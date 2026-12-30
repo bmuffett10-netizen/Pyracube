@@ -1,0 +1,1430 @@
+{
+	default_hide_dependency_lines: false
+	default_min_width: 250
+	default_quest_shape: ""
+	filename: "climb"
+	group: "5C456A6535605562"
+	icon: {
+		count: 1
+		id: "minecraft:spyglass"
+	}
+	id: "45001ABEBC4D0365"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "25B8C5494D74B2C4"
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.8d
+			icon: {
+				count: 1L
+				id: "minecraft:grass_block"
+			}
+			tasks: [
+				{
+					id: "704D43D98D5D5E63"
+					advancement: "pyracube:climb/ring_1"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			rewards: [
+				{
+					id: "06AFF6322AFB4021"
+					item: {
+						count: 1L
+						id: "minecraft:compass"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			id: "6C8E711D091C1CBF"
+			x: 2.4d
+			y: -0.9d
+			dependencies: [
+				"25B8C5494D74B2C4"
+			]
+			icon: {
+				count: 1L
+				id: "minecraft:chain"
+			}
+			tasks: [
+				{
+					id: "6802BD0CFE18EA90"
+					advancement: "pyracube:climb/strung"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			rewards: [
+				{
+					id: "71306F438C691F95"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "40EC3D9B7BD7F506"
+			x: 4.6d
+			y: -0.9d
+			dependencies: [
+				"6C8E711D091C1CBF"
+			]
+			icon: {
+				count: 1L
+				id: "minecraft:hopper"
+			}
+			tasks: [
+				{
+					id: "5B9F35CF6DE701B8"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "03EB76862B3AD656"
+			x: -2.4d
+			y: -0.9d
+			dependencies: [
+				"25B8C5494D74B2C4"
+			]
+			icon: {
+				count: 1L
+				id: "minecraft:filled_map"
+			}
+			tasks: [
+				{
+					id: "4C834C7E581AF45C"
+					item: {
+						count: 1L
+						id: "minecraft:map"
+					}
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "154AF991EA6DFF84"
+					item: {
+						count: 1L
+						id: "minecraft:paper"
+					}
+					type: "item"
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "428D98DFF0D306BD"
+			x: -4.6d
+			y: -0.9d
+			dependencies: [
+				"25B8C5494D74B2C4"
+			]
+			icon: {
+				count: 1L
+				id: "aeronautics:propeller_bearing"
+			}
+			tasks: [
+				{
+					id: "6C24642EF2A61770"
+					advancement: "pyracube:ship/steer"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+		}
+		{
+			id: "2056EC8FA637B9CD"
+			x: -2.9d
+			y: 1.65d
+			dependencies: [
+				"25B8C5494D74B2C4"
+			]
+			icon: {
+				count: 1L
+				id: "create:cogwheel"
+			}
+			tasks: [
+				{
+					id: "458A59A974C10B21"
+					advancement: "pyracube:relay/works_1"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			rewards: [
+				{
+					id: "2A8A53C3B7A4D75B"
+					item: {
+						count: 1L
+						id: "create:cogwheel"
+					}
+					type: "item"
+					count: 8L
+				}
+				{
+					id: "0A0706EF23D8AFE4"
+					item: {
+						count: 1L
+						id: "create:shaft"
+					}
+					type: "item"
+					count: 16L
+				}
+				{
+					id: "7DCDDB0A6DCF4943"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "19C04A845F4F885B"
+			x: -1.45d
+			y: 1.3d
+			dependencies: [
+				"25B8C5494D74B2C4"
+			]
+			icon: {
+				count: 1L
+				id: "ars_nouveau:source_jar"
+			}
+			tasks: [
+				{
+					id: "07C3E0A693D4E996"
+					advancement: "pyracube:relay/spring_1"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			rewards: [
+				{
+					id: "6DEAE487702DA381"
+					item: {
+						count: 1L
+						id: "ars_nouveau:source_jar"
+					}
+					type: "item"
+					count: 2L
+				}
+				{
+					id: "5ED20722B191C6F2"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "21B61D61E254BF63"
+			x: 1.45d
+			y: 1.3d
+			dependencies: [
+				"25B8C5494D74B2C4"
+			]
+			icon: {
+				count: 1L
+				id: "create_new_age:copper_wire"
+			}
+			tasks: [
+				{
+					id: "03784F7A2D44DA8D"
+					advancement: "pyracube:relay/current_1"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			rewards: [
+				{
+					id: "00FEAA92FE19E9F4"
+					item: {
+						count: 1L
+						id: "create_new_age:copper_wire"
+					}
+					type: "item"
+					count: 16L
+				}
+				{
+					id: "32D27CF90EC42D09"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "75339557CD1122E1"
+			x: 2.9d
+			y: 1.65d
+			dependencies: [
+				"25B8C5494D74B2C4"
+			]
+			icon: {
+				count: 1L
+				id: "minecraft:iron_sword"
+			}
+			tasks: [
+				{
+					id: "1A0B76DDE5EB65C8"
+					advancement: "pyracube:relay/hunt_1"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			rewards: [
+				{
+					id: "7E7EA65F14F788D4"
+					item: {
+						count: 1L
+						id: "apotheosis:mysterious_scrap_metal"
+					}
+					type: "item"
+					count: 8L
+				}
+				{
+					id: "11FF9059B2196F56"
+					item: {
+						count: 1L
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+					count: 2L
+				}
+				{
+					id: "51C89CD90E72BD47"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "67D9F239EE80F395"
+			x: 0.0d
+			y: 3.4d
+			dependencies: [
+				"2056EC8FA637B9CD"
+				"19C04A845F4F885B"
+				"21B61D61E254BF63"
+				"75339557CD1122E1"
+			]
+			shape: "hexagon"
+			size: 1.8d
+			icon: {
+				count: 1L
+				id: "create:brass_casing"
+			}
+			tasks: [
+				{
+					id: "7A39B975393EB632"
+					advancement: "pyracube:climb/ring_2"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			rewards: [
+				{
+					id: "1984DA958DE838F7"
+					item: {
+						count: 1L
+						id: "create:brass_ingot"
+					}
+					type: "item"
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "18D909F10051C909"
+			x: -3.44d
+			y: 5.05d
+			dependencies: [
+				"67D9F239EE80F395"
+			]
+			size: 1.06d
+			icon: {
+				count: 1L
+				id: "create:cogwheel"
+			}
+			tasks: [
+				{
+					id: "6480483DA43B3842"
+					advancement: "pyracube:relay/works_2"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			rewards: [
+				{
+					id: "26538039843DE305"
+					item: {
+						count: 1L
+						id: "create:brass_ingot"
+					}
+					type: "item"
+					count: 16L
+				}
+				{
+					id: "3C48B5FD6750C4B5"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "5066135CE0D40120"
+			x: -1.72d
+			y: 4.7d
+			dependencies: [
+				"67D9F239EE80F395"
+			]
+			size: 1.06d
+			icon: {
+				count: 1L
+				id: "ars_nouveau:source_jar"
+			}
+			tasks: [
+				{
+					id: "7B7A5C0F8D468753"
+					advancement: "pyracube:relay/spring_2"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			rewards: [
+				{
+					id: "4C8EC1318F1F78B1"
+					item: {
+						count: 1L
+						id: "ars_nouveau:magebloom_fiber"
+					}
+					type: "item"
+					count: 16L
+				}
+				{
+					id: "2F43CAC045890056"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "52B18EAD4BC28448"
+			x: 1.72d
+			y: 4.7d
+			dependencies: [
+				"67D9F239EE80F395"
+			]
+			size: 1.06d
+			icon: {
+				count: 1L
+				id: "create_new_age:copper_wire"
+			}
+			tasks: [
+				{
+					id: "33A467592FE55B62"
+					advancement: "pyracube:relay/current_2"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			rewards: [
+				{
+					id: "0B78F745C782BAB0"
+					item: {
+						count: 1L
+						id: "oritech:machine_frame_block"
+					}
+					type: "item"
+					count: 8L
+				}
+				{
+					id: "3B9A524BD7B05AFE"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "7620CF66D1F6223A"
+			x: 3.44d
+			y: 5.05d
+			dependencies: [
+				"67D9F239EE80F395"
+			]
+			size: 1.06d
+			icon: {
+				count: 1L
+				id: "minecraft:iron_sword"
+			}
+			tasks: [
+				{
+					id: "1CB75307A5F701CC"
+					advancement: "pyracube:relay/hunt_2"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			rewards: [
+				{
+					id: "3CE11FAC0D078C5E"
+					item: {
+						count: 1L
+						id: "minecraft:diamond"
+					}
+					type: "item"
+					count: 4L
+				}
+				{
+					id: "1AFCB06D92C5E359"
+					item: {
+						count: 1L
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+					count: 8L
+				}
+				{
+					id: "2201A1803E21D195"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "534D296BFC2931B3"
+			x: 0.0d
+			y: 6.8d
+			dependencies: [
+				"18D909F10051C909"
+				"5066135CE0D40120"
+				"52B18EAD4BC28448"
+				"7620CF66D1F6223A"
+			]
+			shape: "hexagon"
+			size: 1.9d
+			icon: {
+				count: 1L
+				id: "ars_nouveau:source_gem"
+			}
+			tasks: [
+				{
+					id: "77F89DBE220FB32F"
+					advancement: "pyracube:climb/ring_3"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			rewards: [
+				{
+					id: "03801D1A3FE0BF82"
+					item: {
+						count: 1L
+						id: "ars_nouveau:source_gem"
+					}
+					type: "item"
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "4E78C1BF987352CE"
+			x: -3.98d
+			y: 8.45d
+			dependencies: [
+				"534D296BFC2931B3"
+			]
+			size: 1.12d
+			icon: {
+				count: 1L
+				id: "create:cogwheel"
+			}
+			tasks: [
+				{
+					id: "364C93484D183A9F"
+					advancement: "pyracube:relay/works_3"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			rewards: [
+				{
+					id: "0C52F40F6ECCCBA7"
+					item: {
+						count: 1L
+						id: "create:precision_mechanism"
+					}
+					type: "item"
+					count: 2L
+				}
+				{
+					id: "7B7A3A413B96572D"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "7C01D82ED87779ED"
+			x: -1.99d
+			y: 8.1d
+			dependencies: [
+				"534D296BFC2931B3"
+			]
+			size: 1.12d
+			icon: {
+				count: 1L
+				id: "ars_nouveau:source_jar"
+			}
+			tasks: [
+				{
+					id: "7FF7A44CDC61954A"
+					advancement: "pyracube:relay/spring_3"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			rewards: [
+				{
+					id: "200ED0A9877A9116"
+					item: {
+						count: 1L
+						id: "ars_nouveau:source_gem_block"
+					}
+					type: "item"
+					count: 4L
+				}
+				{
+					id: "0F77F790EAFC92E6"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "395ACBECE6F19D9B"
+			x: 1.99d
+			y: 8.1d
+			dependencies: [
+				"534D296BFC2931B3"
+			]
+			size: 1.12d
+			icon: {
+				count: 1L
+				id: "create_new_age:copper_wire"
+			}
+			tasks: [
+				{
+					id: "23BEB7465D6E0F6B"
+					advancement: "pyracube:relay/current_3"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			rewards: [
+				{
+					id: "649C37779B6A3C12"
+					item: {
+						count: 1L
+						id: "oritech:machine_speed_addon"
+					}
+					type: "item"
+					count: 2L
+				}
+				{
+					id: "42C2838B05F7D761"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "28F9148DA5204B0D"
+			x: 3.98d
+			y: 8.45d
+			dependencies: [
+				"534D296BFC2931B3"
+			]
+			size: 1.12d
+			icon: {
+				count: 1L
+				id: "minecraft:iron_sword"
+			}
+			tasks: [
+				{
+					id: "4117048F75848B4A"
+					advancement: "pyracube:relay/hunt_3"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			rewards: [
+				{
+					id: "7EBBC5250699CB79"
+					item: {
+						count: 1L
+						id: "minecraft:netherite_scrap"
+					}
+					type: "item"
+					count: 2L
+				}
+				{
+					id: "0AD8A96ECED28392"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "2F7D4550F366B757"
+			x: 0.0d
+			y: 10.2d
+			dependencies: [
+				"4E78C1BF987352CE"
+				"7C01D82ED87779ED"
+				"395ACBECE6F19D9B"
+				"28F9148DA5204B0D"
+			]
+			shape: "hexagon"
+			size: 2.0d
+			icon: {
+				count: 1L
+				id: "minecraft:snow_block"
+			}
+			tasks: [
+				{
+					id: "0E5E816B4F5E8842"
+					advancement: "pyracube:climb/ring_4"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			rewards: [
+				{
+					id: "6EA633B460D7232A"
+					item: {
+						count: 1L
+						id: "minecraft:emerald"
+					}
+					type: "item"
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "7149F8A6E8A4DDBE"
+			x: -4.52d
+			y: 11.85d
+			dependencies: [
+				"2F7D4550F366B757"
+			]
+			size: 1.18d
+			icon: {
+				count: 1L
+				id: "create:cogwheel"
+			}
+			tasks: [
+				{
+					id: "6B4A6704406FFA6A"
+					advancement: "pyracube:relay/works_4"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			rewards: [
+				{
+					id: "1B171EB9F72F1F87"
+					item: {
+						count: 1L
+						id: "create:mechanical_arm"
+					}
+					type: "item"
+					count: 2L
+				}
+				{
+					id: "492C0B359A598122"
+					type: "xp"
+					xp: 400
+				}
+			]
+		}
+		{
+			id: "45A925CA9593D2CE"
+			x: -2.26d
+			y: 11.5d
+			dependencies: [
+				"2F7D4550F366B757"
+			]
+			size: 1.18d
+			icon: {
+				count: 1L
+				id: "ars_nouveau:source_jar"
+			}
+			tasks: [
+				{
+					id: "4725A0CCCB9BB834"
+					advancement: "pyracube:relay/spring_4"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			rewards: [
+				{
+					id: "2A13BF6128A65B28"
+					item: {
+						count: 1L
+						id: "ars_nouveau:wilden_tribute"
+					}
+					type: "item"
+				}
+				{
+					id: "4E9A5B8398C12C6B"
+					type: "xp"
+					xp: 400
+				}
+			]
+		}
+		{
+			id: "40608902D98A4BAA"
+			x: 2.26d
+			y: 11.5d
+			dependencies: [
+				"2F7D4550F366B757"
+			]
+			size: 1.18d
+			icon: {
+				count: 1L
+				id: "create_new_age:copper_wire"
+			}
+			tasks: [
+				{
+					id: "015E223D2D05D464"
+					advancement: "pyracube:relay/current_4"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			rewards: [
+				{
+					id: "74A6F9C6FFDE7050"
+					item: {
+						count: 1L
+						id: "ae2:cell_component_16k"
+					}
+					type: "item"
+				}
+				{
+					id: "255D7E3316BB07A9"
+					type: "xp"
+					xp: 400
+				}
+			]
+		}
+		{
+			id: "545F78C9C88BD765"
+			x: 4.52d
+			y: 11.85d
+			dependencies: [
+				"2F7D4550F366B757"
+			]
+			size: 1.18d
+			icon: {
+				count: 1L
+				id: "minecraft:iron_sword"
+			}
+			tasks: [
+				{
+					id: "16927CC7DA13E453"
+					advancement: "pyracube:relay/hunt_4"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			rewards: [
+				{
+					id: "49F5E38034071B10"
+					item: {
+						count: 1L
+						id: "apotheosis:arcane_sands"
+					}
+					type: "item"
+					count: 4L
+				}
+				{
+					id: "2478C75A87187CB1"
+					type: "xp"
+					xp: 400
+				}
+			]
+		}
+		{
+			id: "2AE95EC240B68CEF"
+			x: 0.0d
+			y: 13.6d
+			dependencies: [
+				"7149F8A6E8A4DDBE"
+				"45A925CA9593D2CE"
+				"40608902D98A4BAA"
+				"545F78C9C88BD765"
+			]
+			shape: "hexagon"
+			size: 2.1d
+			icon: {
+				count: 1L
+				id: "minecraft:lightning_rod"
+			}
+			tasks: [
+				{
+					id: "0836AD6DC82C757C"
+					advancement: "pyracube:climb/ring_5"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			rewards: [
+				{
+					id: "02938E14D9269767"
+					item: {
+						count: 1L
+						id: "minecraft:diamond"
+					}
+					type: "item"
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "1DF47538CD17B26F"
+			x: -5.06d
+			y: 15.25d
+			dependencies: [
+				"2AE95EC240B68CEF"
+			]
+			size: 1.24d
+			icon: {
+				count: 1L
+				id: "create:cogwheel"
+			}
+			tasks: [
+				{
+					id: "2BBE6FD70D169B88"
+					advancement: "pyracube:relay/works_5"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			rewards: [
+				{
+					id: "039F744B743C6095"
+					item: {
+						count: 1L
+						id: "create:sturdy_sheet"
+					}
+					type: "item"
+					count: 16L
+				}
+				{
+					id: "5776A1ECC9A9711C"
+					type: "xp"
+					xp: 800
+				}
+			]
+		}
+		{
+			id: "64B681456AD65149"
+			x: -2.53d
+			y: 14.9d
+			dependencies: [
+				"2AE95EC240B68CEF"
+			]
+			size: 1.24d
+			icon: {
+				count: 1L
+				id: "ars_nouveau:source_jar"
+			}
+			tasks: [
+				{
+					id: "75D25ACCD8929B23"
+					advancement: "pyracube:relay/spring_5"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			rewards: [
+				{
+					id: "5783F5C5824A6C53"
+					item: {
+						count: 1L
+						id: "ars_nouveau:wilden_tribute"
+					}
+					type: "item"
+				}
+				{
+					id: "75C6B70B0F7EEF6D"
+					type: "xp"
+					xp: 800
+				}
+			]
+		}
+		{
+			id: "560744602C8D9F99"
+			x: 2.53d
+			y: 14.9d
+			dependencies: [
+				"2AE95EC240B68CEF"
+			]
+			size: 1.24d
+			icon: {
+				count: 1L
+				id: "create_new_age:copper_wire"
+			}
+			tasks: [
+				{
+					id: "67BDCB03686708DB"
+					advancement: "pyracube:relay/current_5"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			rewards: [
+				{
+					id: "2995EBBEE1B60A41"
+					item: {
+						count: 1L
+						id: "oritech:machine_ultimate_addon"
+					}
+					type: "item"
+				}
+				{
+					id: "63A21586D7C4130E"
+					type: "xp"
+					xp: 800
+				}
+			]
+		}
+		{
+			id: "0E0EAE0CCA217707"
+			x: 5.06d
+			y: 15.25d
+			dependencies: [
+				"2AE95EC240B68CEF"
+			]
+			size: 1.24d
+			icon: {
+				count: 1L
+				id: "minecraft:iron_sword"
+			}
+			tasks: [
+				{
+					id: "53CAED4C1719F827"
+					advancement: "pyracube:relay/hunt_5"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			rewards: [
+				{
+					id: "04CF5CD262385295"
+					item: {
+						count: 1L
+						id: "apotheosis:godforged_pearl"
+					}
+					type: "item"
+				}
+				{
+					id: "793B563566FD02C5"
+					type: "xp"
+					xp: 800
+				}
+			]
+		}
+		{
+			id: "6DC0D53B0C398220"
+			x: 0.0d
+			y: 17.0d
+			dependencies: [
+				"1DF47538CD17B26F"
+				"64B681456AD65149"
+				"560744602C8D9F99"
+				"0E0EAE0CCA217707"
+			]
+			shape: "hexagon"
+			size: 2.2d
+			icon: {
+				count: 1L
+				id: "minecraft:nautilus_shell"
+			}
+			tasks: [
+				{
+					id: "02E463D832B55802"
+					advancement: "pyracube:climb/ring_6"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			rewards: [
+				{
+					id: "7C0AE009D6A5C44C"
+					item: {
+						count: 1L
+						id: "minecraft:heart_of_the_sea"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			id: "04DEE2A1CBA71B6D"
+			x: -5.6d
+			y: 18.650000000000002d
+			dependencies: [
+				"6DC0D53B0C398220"
+			]
+			shape: "gear"
+			size: 1.3d
+			icon: {
+				count: 1L
+				id: "create:cogwheel"
+			}
+			tasks: [
+				{
+					id: "714266593A7CCF84"
+					advancement: "pyracube:relay/works_6"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			rewards: [
+				{
+					id: "6978F83986088578"
+					item: {
+						count: 1L
+						id: "minecraft:netherite_ingot"
+					}
+					type: "item"
+					count: 4L
+				}
+				{
+					id: "113EE353376D6640"
+					type: "xp"
+					xp: 1200
+				}
+			]
+		}
+		{
+			id: "24D954C56618F512"
+			x: -2.8d
+			y: 18.3d
+			dependencies: [
+				"6DC0D53B0C398220"
+			]
+			shape: "gear"
+			size: 1.3d
+			icon: {
+				count: 1L
+				id: "ars_nouveau:source_jar"
+			}
+			tasks: [
+				{
+					id: "2D894C025E66AC12"
+					advancement: "pyracube:relay/spring_6"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			rewards: [
+				{
+					id: "186B8B73EA0F9801"
+					item: {
+						count: 1L
+						id: "minecraft:totem_of_undying"
+					}
+					type: "item"
+					count: 2L
+				}
+				{
+					id: "3A3D7C9A5A3F6929"
+					type: "xp"
+					xp: 1200
+				}
+			]
+		}
+		{
+			id: "3040D8B817ADC67C"
+			x: 2.8d
+			y: 18.3d
+			dependencies: [
+				"6DC0D53B0C398220"
+			]
+			shape: "gear"
+			size: 1.3d
+			icon: {
+				count: 1L
+				id: "create_new_age:copper_wire"
+			}
+			tasks: [
+				{
+					id: "2D22B734112FAC26"
+					advancement: "pyracube:relay/current_6"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			rewards: [
+				{
+					id: "63E50CB190C0B1DB"
+					item: {
+						count: 1L
+						id: "oritech:superconductor"
+					}
+					type: "item"
+					count: 32L
+				}
+				{
+					id: "7FC6F280E89EA822"
+					type: "xp"
+					xp: 1200
+				}
+			]
+		}
+		{
+			id: "6CF1F316C66FA769"
+			x: 5.6d
+			y: 18.650000000000002d
+			dependencies: [
+				"6DC0D53B0C398220"
+			]
+			shape: "gear"
+			size: 1.3d
+			icon: {
+				count: 1L
+				id: "minecraft:iron_sword"
+			}
+			tasks: [
+				{
+					id: "358D69A920204E87"
+					advancement: "pyracube:relay/hunt_6"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			rewards: [
+				{
+					id: "344DFE8F1E764652"
+					item: {
+						count: 1L
+						id: "minecraft:enchanted_golden_apple"
+					}
+					type: "item"
+					count: 2L
+				}
+				{
+					id: "0294C5CF516D69C7"
+					type: "xp"
+					xp: 1200
+				}
+			]
+		}
+		{
+			id: "7D49EC3057C0C38E"
+			x: -5.4d
+			y: 3.4d
+			dependencies: [
+				"67D9F239EE80F395"
+			]
+			tasks: [
+				{
+					id: "3F1B54278DB0A194"
+					item: {
+						count: 1L
+						id: "apotheosis:salvaging_table"
+					}
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "5B490640D265D55B"
+					item: {
+						count: 1L
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "226370A7B5C0D52E"
+			x: -6.2d
+			y: 6.8d
+			dependencies: [
+				"7D49EC3057C0C38E"
+			]
+			tasks: [
+				{
+					id: "1C646C70FAB7F4DD"
+					item: {
+						count: 1L
+						id: "apotheosis:reforging_table"
+					}
+					type: "item"
+				}
+				{
+					id: "5163B5080C295464"
+					item: {
+						count: 1L
+						id: "apothic_enchanting:hellshelf"
+					}
+					type: "item"
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "7A0AD62432E4F514"
+					item: {
+						count: 1L
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "203F59304801D222"
+			x: -7.0d
+			y: 10.2d
+			dependencies: [
+				"226370A7B5C0D52E"
+			]
+			tasks: [
+				{
+					id: "56D5A0BF7945AB95"
+					item: {
+						count: 1L
+						id: "minecraft:netherite_chestplate"
+					}
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "3765E6D000BF93B5"
+					item: {
+						count: 1L
+						id: "minecraft:enchanted_golden_apple"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			id: "256CFD46EC05C8BF"
+			x: 5.4d
+			y: 3.4d
+			dependencies: [
+				"67D9F239EE80F395"
+			]
+			tasks: [
+				{
+					id: "29C98DFE77383B4B"
+					item: {
+						count: 1L
+						id: "waystones:waystone"
+					}
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "1229400277411044"
+					item: {
+						count: 1L
+						id: "waystones:warp_dust"
+					}
+					type: "item"
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "1577E2C0B141E697"
+			x: 0.0d
+			y: 20.6d
+			dependencies: [
+				"04DEE2A1CBA71B6D"
+				"24D954C56618F512"
+				"3040D8B817ADC67C"
+				"6CF1F316C66FA769"
+			]
+			shape: "hexagon"
+			size: 2.2d
+			icon: {
+				count: 1L
+				id: "minecraft:pointed_dripstone"
+			}
+			tasks: [
+				{
+					id: "4267B4AAB324CA70"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "1A0BABBF14355879"
+					item: {
+						count: 1L
+						id: "minecraft:nether_star"
+					}
+					type: "item"
+				}
+				{
+					id: "50418100892A6B3B"
+					type: "xp"
+					xp: 3000
+				}
+			]
+		}
+		{
+			id: "68C6B723E8292DB0"
+			x: 7.0d
+			y: 10.2d
+			dependencies: [
+				"2F7D4550F366B757"
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{
+					id: "71BD4C41529071E6"
+					item: {
+						count: 1L
+						id: "pyracube:crown"
+					}
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "4F89744E5278F336"
+					item: {
+						count: 1L
+						id: "minecraft:netherite_block"
+					}
+					type: "item"
+				}
+				{
+					id: "11893D98392C4B10"
+					type: "xp"
+					xp: 2000
+				}
+			]
+		}
+	]
+}

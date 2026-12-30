@@ -1,0 +1,594 @@
+{
+	default_hide_dependency_lines: false
+	default_min_width: 230
+	default_quest_shape: ""
+	filename: "ship"
+	group: "5C456A6535605562"
+	icon: {
+		count: 1
+		id: "aeronautics:aviators_goggles"
+	}
+	id: "44A39382EDB7C949"
+	images: [ ]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			id: "0355E9560038AB44"
+			x: -6.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "5B16679F18131711"
+					item: {
+						count: 1L
+						id: "simulated:physics_assembler"
+					}
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "25926EED6DFADF23"
+					item: {
+						count: 1L
+						id: "simulated:honey_glue"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			id: "163043068229810B"
+			x: -4.0d
+			y: 0.0d
+			dependencies: [
+				"0355E9560038AB44"
+			]
+			icon: {
+				count: 1L
+				id: "simulated:steering_wheel"
+			}
+			tasks: [
+				{
+					id: "0F2F809F9AF39D07"
+					advancement: "pyracube:ship/steer"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			rewards: [
+				{
+					id: "1AA5EFA326987704"
+					item: {
+						count: 1L
+						id: "minecraft:oak_planks"
+					}
+					type: "item"
+					count: 64L
+				}
+			]
+		}
+		{
+			id: "2DA139C0593A9196"
+			x: -2.0d
+			y: 0.0d
+			dependencies: [
+				"163043068229810B"
+			]
+			icon: {
+				count: 1L
+				id: "minecraft:bundle"
+			}
+			tasks: [
+				{
+					id: "0BE49147C169B733"
+					advancement: "pyracube:ship/fold"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			rewards: [
+				{
+					id: "18E0603145964521"
+					item: {
+						count: 1L
+						id: "minecraft:chest"
+					}
+					type: "item"
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "56B0D91734107263"
+			x: 0.0d
+			y: 0.0d
+			dependencies: [
+				"163043068229810B"
+			]
+			icon: {
+				count: 1L
+				id: "minecraft:lantern"
+			}
+			tasks: [
+				{
+					id: "539AB60A0305172D"
+					advancement: "pyracube:ship/dock"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			rewards: [
+				{
+					id: "30219F8C72547F00"
+					item: {
+						count: 1L
+						id: "minecraft:lantern"
+					}
+					type: "item"
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "0925A618C94FA25A"
+			x: 2.0d
+			y: 0.0d
+			dependencies: [
+				"163043068229810B"
+			]
+			tasks: [
+				{
+					id: "6C3362CC33B3174A"
+					item: {
+						count: 1L
+						id: "aeronautics:propeller_bearing"
+					}
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "6623E6EEF63CCF59"
+					item: {
+						count: 1L
+						id: "create:shaft"
+					}
+					type: "item"
+					count: 16L
+				}
+				{
+					id: "7F782A4E6BC9DCC6"
+					item: {
+						count: 1L
+						id: "create:cogwheel"
+					}
+					type: "item"
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "378670A431330202"
+			x: 2.0d
+			y: 1.8d
+			dependencies: [
+				"0925A618C94FA25A"
+			]
+			tasks: [
+				{
+					id: "0590AECBA6351EB1"
+					item: {
+						count: 1L
+						id: "aeronautics:wooden_propeller"
+					}
+					type: "item"
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "353379F86260B9E7"
+			x: 4.0d
+			y: 0.0d
+			dependencies: [
+				"0925A618C94FA25A"
+			]
+			size: 1.2d
+			tasks: [
+				{
+					id: "5B672C61B87CA874"
+					item: {
+						count: 1L
+						id: "createpropulsion:stirling_engine"
+					}
+					type: "item"
+				}
+				{
+					id: "2D3F945EA6D7C69C"
+					item: {
+						count: 1L
+						id: "createpropulsion:solid_burner"
+					}
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "2373019C4488CA1C"
+					item: {
+						count: 1L
+						id: "minecraft:coal"
+					}
+					type: "item"
+					count: 32L
+				}
+			]
+		}
+		{
+			id: "44CE628899570579"
+			x: 4.0d
+			y: -2.0d
+			dependencies: [
+				"0925A618C94FA25A"
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "0EFC016FBCEB8DBC"
+					item: {
+						count: 1L
+						id: "pyracube:inner_shaft"
+					}
+					type: "item"
+				}
+				{
+					id: "68348532EF54F35A"
+					item: {
+						count: 1L
+						id: "pyracube:outer_shaft"
+					}
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "3D39FB9F25BEADE6"
+					item: {
+						count: 1L
+						id: "create:shaft"
+					}
+					type: "item"
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "6D85FC981C5353C8"
+			x: 4.0d
+			y: 1.8d
+			dependencies: [
+				"353379F86260B9E7"
+			]
+			tasks: [
+				{
+					id: "0756F93A417297E6"
+					item: {
+						count: 1L
+						id: "simulated:throttle_lever"
+					}
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "316A1F5B219B045F"
+					item: {
+						count: 1L
+						id: "minecraft:redstone"
+					}
+					type: "item"
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "0A81354ADECA99AB"
+			x: 0.0d
+			y: -2.0d
+			dependencies: [
+				"163043068229810B"
+			]
+			tasks: [
+				{
+					id: "5E31A2E9786149F6"
+					item: {
+						count: 1L
+						id: "aeronautics:white_envelope"
+					}
+					type: "item"
+					count: 16L
+				}
+				{
+					id: "670C5AA74D441CEE"
+					item: {
+						count: 1L
+						id: "aeronautics:adjustable_burner"
+					}
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "63E27221F7C7BD0D"
+					item: {
+						count: 1L
+						id: "minecraft:white_wool"
+					}
+					type: "item"
+					count: 32L
+				}
+			]
+		}
+		{
+			id: "354DC7824C83DD16"
+			x: 2.0d
+			y: -2.0d
+			dependencies: [
+				"0A81354ADECA99AB"
+			]
+			size: 1.2d
+			tasks: [
+				{
+					id: "541F9CF4F70F3296"
+					item: {
+						count: 1L
+						id: "aeronautics:levitite"
+					}
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "0464A524A8D89329"
+					item: {
+						count: 1L
+						id: "aeronautics:levitite"
+					}
+					type: "item"
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "24B04C1CD12F289F"
+			x: 6.0d
+			y: 0.0d
+			dependencies: [
+				"353379F86260B9E7"
+			]
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [
+				{
+					id: "45A45BB913F707E8"
+					item: {
+						count: 1L
+						id: "createpropulsion:solid_fuel_thruster"
+					}
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "01D4C6E71AE92733"
+					item: {
+						count: 1L
+						id: "minecraft:coal_block"
+					}
+					type: "item"
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "5045A25C9D95073A"
+			x: 6.0d
+			y: 1.8d
+			dependencies: [
+				"24B04C1CD12F289F"
+			]
+			tasks: [
+				{
+					id: "4B34D79696FE7F98"
+					item: {
+						count: 1L
+						id: "createpropulsion:vector_thruster"
+					}
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "7C811B7BA7B910D7"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "55C9AA491E9FFC51"
+			x: 6.0d
+			y: -2.0d
+			dependencies: [
+				"24B04C1CD12F289F"
+			]
+			tasks: [
+				{
+					id: "1CB8352FA765B218"
+					item: {
+						count: 1L
+						id: "createpropulsion:ion_thruster"
+					}
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "5854D1959AA11FCF"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "353F1D460AA92D5D"
+			x: -2.0d
+			y: 1.8d
+			dependencies: [
+				"163043068229810B"
+			]
+			tasks: [
+				{
+					id: "1B68DEFD508B7982"
+					item: {
+						count: 1L
+						id: "aeroworks:control_desk"
+					}
+					type: "item"
+				}
+				{
+					id: "389F45BFCA6AB0A3"
+					item: {
+						count: 1L
+						id: "aeroworks:yoke_module"
+					}
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "28C9D6A6FB999D34"
+					item: {
+						count: 1L
+						id: "minecraft:glass_pane"
+					}
+					type: "item"
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "197038EFDC7E6DAE"
+			x: -4.0d
+			y: 1.8d
+			dependencies: [
+				"353F1D460AA92D5D"
+			]
+			tasks: [
+				{
+					id: "3E1F35DA71C8D641"
+					item: {
+						count: 1L
+						id: "simulated:altitude_sensor"
+					}
+					type: "item"
+				}
+				{
+					id: "34AD6EAAF5D56F7E"
+					item: {
+						count: 1L
+						id: "simulated:velocity_sensor"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			id: "709EC9BF2DDBE31D"
+			x: -4.0d
+			y: -2.0d
+			dependencies: [
+				"163043068229810B"
+			]
+			tasks: [
+				{
+					id: "5D8345F18358ECFE"
+					item: {
+						count: 1L
+						id: "aeroworks:gyroscope"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			id: "12E6E1C533ABDDC7"
+			x: -2.0d
+			y: -2.0d
+			dependencies: [
+				"163043068229810B"
+			]
+			tasks: [
+				{
+					id: "05ECEE178144966A"
+					item: {
+						count: 1L
+						id: "createbigcannons:cannon_mount"
+					}
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "63360E7B87467925"
+					item: {
+						count: 1L
+						id: "createbigcannons:solid_shot"
+					}
+					type: "item"
+					count: 4L
+				}
+				{
+					id: "61093F4674829708"
+					item: {
+						count: 1L
+						id: "createbigcannons:powder_charge"
+					}
+					type: "item"
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "6C7093FE238B15D2"
+			x: 0.0d
+			y: 1.8d
+			dependencies: [
+				"56B0D91734107263"
+			]
+			tasks: [
+				{
+					id: "5629EE6262F33EB5"
+					item: {
+						count: 1L
+						id: "simulated:rope_winch"
+					}
+					type: "item"
+				}
+				{
+					id: "04BE31259922B49A"
+					item: {
+						count: 1L
+						id: "simulated:docking_connector"
+					}
+					type: "item"
+				}
+			]
+		}
+	]
+}

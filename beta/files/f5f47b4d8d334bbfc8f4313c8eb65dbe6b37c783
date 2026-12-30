@@ -1,0 +1,212 @@
+{
+	default_hide_dependency_lines: false
+	default_min_width: 230
+	default_quest_shape: ""
+	filename: "handy"
+	group: "3DDD9833DB9A25E8"
+	icon: {
+		count: 1
+		id: "constructionstick:wooden_stick"
+	}
+	id: "737E73E2192B4961"
+	images: [ ]
+	order_index: 12
+	quest_links: [ ]
+	quests: [
+		{
+			id: "0FBD9A72F8427CAE"
+			x: 0.0d
+			y: 0.0d
+			tasks: [
+				{
+					id: "2ADEAC77FB963C56"
+					item: {
+						count: 1L
+						id: "constructionstick:wooden_stick"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			id: "5020C76DE1318477"
+			x: 1.9d
+			y: 0.0d
+			icon: {
+				count: 1L
+				id: "minecraft:golden_pickaxe"
+			}
+			tasks: [
+				{
+					id: "09BE6447FAD40270"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "294687D36B512116"
+			x: 3.8d
+			y: 0.0d
+			tasks: [
+				{
+					id: "1FA71209B342857A"
+					item: {
+						count: 1L
+						id: "toolbelt:belt"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			id: "2B0CCEB5F9478700"
+			x: 5.699999999999999d
+			y: 0.0d
+			tasks: [
+				{
+					id: "29829D2C3AFFE595"
+					item: {
+						count: 1L
+						id: "torchmaster:megatorch"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			id: "737C3BC0EE84471A"
+			x: 7.6d
+			y: 0.0d
+			tasks: [
+				{
+					id: "68F5E537DF3EFE6C"
+					item: {
+						count: 1L
+						id: "waystones:waystone"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			id: "701A1AA5F81B1127"
+			x: 0.0d
+			y: 1.9d
+			tasks: [
+				{
+					id: "630F74A73F8A5B34"
+					item: {
+						count: 1L
+						id: "buildinggadgets2:gadget_building"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			id: "7436B65823161B8A"
+			x: 1.9d
+			y: 1.9d
+			icon: {
+				count: 1L
+				id: "ars_nouveau:ring_of_potential"
+			}
+			tasks: [
+				{
+					id: "19921FCB1490515F"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "07668ECB9E4F435F"
+			x: 3.8d
+			y: 1.9d
+			icon: {
+				count: 1L
+				id: "minecraft:spyglass"
+			}
+			tasks: [
+				{
+					id: "717A73F720BB8C9A"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "0E535C7B5C1D5226"
+			x: 5.699999999999999d
+			y: 1.9d
+			icon: {
+				count: 1L
+				id: "minecraft:crafting_table"
+			}
+			tasks: [
+				{
+					id: "2863CE0F71074665"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "0E3DC69891802850"
+			x: 7.6d
+			y: 1.9d
+			icon: {
+				count: 1L
+				id: "minecraft:writable_book"
+			}
+			tasks: [
+				{
+					id: "35EEE419EDF32B60"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "246E53D2900A711B"
+			x: 0.0d
+			y: 3.8d
+			tasks: [
+				{
+					id: "1B6CFC6E9BBE4A9C"
+					item: {
+						count: 1L
+						id: "supplementaries:slingshot"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			id: "2819F88028BA7C91"
+			x: 1.9d
+			y: 3.8d
+			tasks: [
+				{
+					id: "6BBF03AC0A2C5FC6"
+					item: {
+						count: 1L
+						id: "supplementaries:jar"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			id: "61E5B4817E8F5456"
+			x: 3.8d
+			y: 3.8d
+			icon: {
+				count: 1L
+				id: "minecraft:hay_block"
+			}
+			tasks: [
+				{
+					id: "4C1C0C762C7F3CAA"
+					type: "checkmark"
+				}
+			]
+		}
+	]
+}

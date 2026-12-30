@@ -1,0 +1,231 @@
+{
+	default_hide_dependency_lines: false
+	default_min_width: 230
+	default_quest_shape: ""
+	filename: "power"
+	group: "35639B677896B4D7"
+	icon: {
+		count: 1
+		id: "create_new_age:generator_coil"
+	}
+	id: "5848F360C982E746"
+	images: [ ]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			id: "0AAB3C8BA3B09939"
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "7FC224259538DAA7"
+					item: {
+						count: 1L
+						id: "create_new_age:generator_coil"
+					}
+					type: "item"
+					count: 3L
+				}
+			]
+			rewards: [
+				{
+					id: "52D5135C0246B4FD"
+					item: {
+						count: 1L
+						id: "create_new_age:magnetite_block"
+					}
+					type: "item"
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "15BAD104D64F4A27"
+			x: 0.0d
+			y: 1.8d
+			dependencies: [
+				"0AAB3C8BA3B09939"
+			]
+			tasks: [
+				{
+					id: "4BFC3D80AC45213F"
+					item: {
+						count: 1L
+						id: "create_new_age:layered_magnet"
+					}
+					type: "item"
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "06D635827BE9303B"
+			x: 2.0d
+			y: 0.0d
+			dependencies: [
+				"0AAB3C8BA3B09939"
+			]
+			tasks: [
+				{
+					id: "139543B7951A1E58"
+					item: {
+						count: 1L
+						id: "create_new_age:basic_energiser"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			id: "71B6F8D7315CB573"
+			x: 4.0d
+			y: 0.0d
+			dependencies: [
+				"06D635827BE9303B"
+			]
+			tasks: [
+				{
+					id: "112C806F166390E6"
+					item: {
+						count: 1L
+						id: "create_new_age:basic_motor"
+					}
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "7230994638299EFD"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "7855A3A0DF164479"
+			x: 2.0d
+			y: 1.8d
+			dependencies: [
+				"0AAB3C8BA3B09939"
+			]
+			tasks: [
+				{
+					id: "39285B72918341E4"
+					item: {
+						count: 1L
+						id: "pipez:energy_pipe"
+					}
+					type: "item"
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "1E33DFC59025DFF1"
+					item: {
+						count: 1L
+						id: "pipez:item_pipe"
+					}
+					type: "item"
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "5DA4FC8609B093F1"
+			x: 2.0d
+			y: -1.8d
+			dependencies: [
+				"0AAB3C8BA3B09939"
+			]
+			tasks: [
+				{
+					id: "4BD3FF511B56ADAE"
+					item: {
+						count: 1L
+						id: "oritech:big_solar_panel_block"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			id: "5846519D072BD32F"
+			x: 4.0d
+			y: -1.8d
+			dependencies: [
+				"0AAB3C8BA3B09939"
+			]
+			tasks: [
+				{
+					id: "7CD1ECFD13C46B14"
+					item: {
+						count: 1L
+						id: "oritech:basic_generator_block"
+					}
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "2CC417344E178C99"
+					item: {
+						count: 1L
+						id: "minecraft:coal_block"
+					}
+					type: "item"
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "11940439203BBA18"
+			x: 4.0d
+			y: 1.8d
+			dependencies: [
+				"7855A3A0DF164479"
+			]
+			tasks: [
+				{
+					id: "7DF3D938C18208E4"
+					item: {
+						count: 1L
+						id: "oritech:small_storage_block"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			id: "7EC859B1FC14E9CB"
+			x: 6.0d
+			y: -1.8d
+			dependencies: [
+				"5846519D072BD32F"
+				"11940439203BBA18"
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "585DB219346262D1"
+					item: {
+						count: 1L
+						id: "oritech:reactor_controller"
+					}
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "009BC94FD338CA77"
+					type: "xp"
+					xp: 400
+				}
+			]
+		}
+	]
+}
