@@ -1,0 +1,981 @@
+{
+	chapter_group.5C456A6535605562.title: "The climb"
+	chapter.1C98E64A78CD9AA5.title: "Finding your feet"
+	chapter.1C98E64A78CD9AA5.chapter_subtitle: [
+		"The first evening"
+	]
+	quest.61C24E43E0D4DF0A.title: "Hello"
+	quest.61C24E43E0D4DF0A.quest_desc: [
+		"You are on the top of a mountain that hangs in the sky. Everything is a little better further down, and a little worse for you."
+		""
+		"This book has a tree for every part of the way. They are drawn so you can start anywhere. This one is for your first evening."
+		""
+		"Tick this one yourself. Most others tick when you have or do the thing."
+	]
+	quest.0827B49BAE3B43F3.title: "Wood"
+	quest.0827B49BAE3B43F3.quest_desc: [
+		"Punch a tree, or be a cube and absorb it whole. Hold the left mouse button on a log and it spreads through the logs beside it."
+	]
+	quest.294984E8FB89A9EB.title: "Stone"
+	quest.294984E8FB89A9EB.quest_desc: [
+		"Dig a little into the hillside. The land here is a few hundred blocks thick at most, and then there is sky, so mind where you fall."
+	]
+	quest.63F487BBE52D19B4.title: "Iron"
+	quest.63F487BBE52D19B4.quest_desc: [
+		"Ores sit at the same share of the depth as in any world. Iron is about everywhere. Zinc is the pale one with a green tint, and you will want all of it."
+	]
+	quest.3E121357DD60258D.title: "Zinc"
+	quest.3E121357DD60258D.quest_desc: [
+		"With zinc, copper and andesite you can start Create. That is where most journeys begin in earnest."
+	]
+	quest.2FC9DB6F1C2DA6AC.title: "Something to eat"
+	quest.2FC9DB6F1C2DA6AC.quest_desc: [
+		"Bread does for now. A cooking pot does much better: warm meals keep you full for longer and heal you on the side."
+	]
+	quest.20F4E5429E154968.title: "A bed"
+	quest.20F4E5429E154968.quest_desc: [
+		"Sleeping sets where you come back. The room in your cube is a fine place for it: it goes where you go, and nothing gets in."
+	]
+	quest.4AAA934019C2A012.title: "Bigger pockets"
+	quest.4AAA934019C2A012.quest_desc: [
+		"A backpack is cheap and takes upgrades: pick things up by itself, feed you, smelt as you walk. You can wear it."
+	]
+	quest.524EDEFD61A20E67.title: "If you die"
+	quest.524EDEFD61A20E67.quest_desc: [
+		"Your things wait in a grave where you fell, and you get a key that points the way."
+		""
+		"Over the edge counts as falling. Your cube catches itself and comes back to the land beside it. On foot, keep the cube in your pocket or near you: on a fall that would kill you it comes out by itself, rope and all, and takes the landing. It can do that once a minute."
+	]
+	quest.344FF2695927B0BF.title: "Keep the dark out"
+	quest.344FF2695927B0BF.quest_desc: [
+		"Things come out at night, and they are dressed for it: some wear named armour, and you can take it off them."
+		""
+		"A mega torch keeps a large area quiet once you can afford one."
+	]
+	quest.3A47B2822B247878.title: "Chests are yours alone"
+	quest.3A47B2822B247878.quest_desc: [
+		"Every chest you find out there holds a separate roll for each player. Take it all. Your friend will find theirs full."
+	]
+	chapter.5298DE906D649DB3.title: "The cube"
+	chapter.5298DE906D649DB3.chapter_subtitle: [
+		"What you are"
+	]
+	quest.5B2ECE1959AB3E58.title: "You, but square"
+	quest.5B2ECE1959AB3E58.quest_desc: [
+		"Caps Lock puts you in your cube and takes you out again. Held down it opens a wheel with everything else."
+		""
+		"Those two are really all there is to learn. If you skipped the tutorial and regret it, the command is /tutorial."
+	]
+	quest.26681CBA0BFFB181.title: "Out on foot"
+	quest.26681CBA0BFFB181.quest_desc: [
+		"Tap Caps Lock to stand beside your cube. It follows you like a dog, waits if you tell it to, and comes when called. All of that is on the wheel."
+	]
+	quest.3A170C24C2D253DB.title: "In the air"
+	quest.3A170C24C2D253DB.quest_desc: [
+		"Jump again while you are falling. Everyone starts with two of those before the cube has to touch something. Every ring you open gives you more."
+	]
+	quest.535FFD1AF63D88B7.title: "Taking things in"
+	quest.535FFD1AF63D88B7.quest_desc: [
+		"Absorb 64 blocks. Hold left click and it spreads through the same kind of block, up to 8 at once for now. Each ring you open makes it more."
+		""
+		"Chests you absorb arrive with what was in them. Blocks come as themselves, as if with silk touch."
+	]
+	quest.178B9821662B446F.title: "The room"
+	quest.178B9821662B446F.quest_desc: [
+		"There is a room in you. Put chests along the walls: together they are your storage, and all you absorb goes there. Build a workshop, a farm, a bedroom. It comes along on every journey."
+	]
+	quest.3B3DC72E12CCA962.title: "Plugged in"
+	quest.3B3DC72E12CCA962.quest_desc: [
+		"Hoppers, funnels, chutes and pipes work on the outside of your cube: they reach your room's storage. Roll up to your old mine, let it load you, and roll off."
+	]
+	quest.20BD3B2DDCF4F7F2.title: "Building on yourself"
+	quest.20BD3B2DDCF4F7F2.quest_desc: [
+		"Pick Build on the wheel. Now you place blocks on the cube, as yourself, from your storage. Arms, drills, a hat."
+		""
+		"What you build can be saved as a machine in one of your slots, and brought out with one key."
+	]
+	quest.17D13833C0A0ABFF.title: "Throw it"
+	quest.17D13833C0A0ABFF.quest_desc: [
+		"With the cube in your pocket, press the drop key. It flies where you look, and you can get in once it is on its way. This is a perfectly good way to cross a gap."
+	]
+	quest.0E4BB71DFEE8D34F.title: "Dressing up"
+	quest.0E4BB71DFEE8D34F.quest_desc: [
+		"The wheel has Cube's look: any block as your skin. A pumpkin rolling past is a good way to meet people."
+	]
+	quest.05FA5D5F44682805.title: "Life jacket"
+	quest.05FA5D5F44682805.quest_desc: [
+		"Fall far enough to regret it, with your cube in your pocket or following you."
+		""
+		"It needs a minute before it can do it again, and it will not come if something is built on it."
+	]
+	quest.2F9EE37C20441FF2.title: "A thousand blocks"
+	quest.2F9EE37C20441FF2.quest_desc: [
+		"Absorb 1,000 blocks in all."
+	]
+	quest.2B172CB5225DFA48.title: "Ten thousand"
+	quest.2B172CB5225DFA48.quest_desc: [
+		"Absorb 10,000 blocks. There is a hole somewhere with your name on it."
+	]
+	chapter.45001ABEBC4D0365.title: "The mountain"
+	chapter.45001ABEBC4D0365.chapter_subtitle: [
+		"Six rings, four lines, twenty-four relays"
+	]
+	quest.25B8C5494D74B2C4.title: "Haven"
+	quest.25B8C5494D74B2C4.quest_desc: [
+		"The top of the world, and where you begin. Grass, trees and the castle. Every plain ore, and hardly any of the precious ones."
+		""
+		"How it works: below you lies a sea of cloud, and under it the rest of the mountain. Four old lines run down it from the ring of stones, one to each compass point. In every ring each line has a relay. Wake all four and the clouds sink to the next ring, for everyone in the world."
+		""
+		"Coloured beams stand over the relays that still want something. Hold Caps Lock and pick The way down to see them all."
+	]
+	quest.6C8E711D091C1CBF.title: "Stringing a line"
+	quest.6C8E711D091C1CBF.quest_desc: [
+		"Go to a relay by the stones, or to any that is awake, and right-click it with an empty hand. Sneak while you do it at the Works. If you have what the line is made of, you now have its end."
+		""
+		"Bring it to the relay below: on foot, as the cube, or by ship. The masts show the way. It does not come along through a waystone. If you lose it, it winds itself back up, and taking it again costs nothing."
+	]
+	quest.40EC3D9B7BD7F506.title: "What a line is for"
+	quest.40EC3D9B7BD7F506.quest_desc: [
+		"Every relay that is awake shares what its line carries with all the others on it, the one by the stones too. The Works carry goods, the Current power, the Spring source, the Hunt anything liquid."
+		""
+		"So put your ore in at the bottom, let machines on the summit take it out, work it and put it back, and pick up the result wherever you happen to be. Pipes, belts, wires and jars all work on a relay. Each one you wake also makes the Current and the Spring hold more."
+	]
+	quest.03EB76862B3AD656.title: "Lay of the land"
+	quest.03EB76862B3AD656.quest_desc: [
+		"M opens the world map. The mountain is about 25,000 blocks across and stands in a sea. Its middle is at 0, 0, so when you are lost, that way is up."
+	]
+	quest.428D98DFF0D306BD.title: "A way down"
+	quest.428D98DFF0D306BD.quest_desc: [
+		"The faces between rings can be walked, if you have an afternoon. As a cube you can simply jump and mind where you land. A ship carries what you find. See the tree about ships."
+	]
+	quest.2056EC8FA637B9CD.title: "The Works, Haven"
+	quest.2056EC8FA637B9CD.quest_desc: [
+		"North. It wants andesite alloy, a water wheel, and to feel something turn."
+		""
+		"Put a shaft, a cogwheel or the water wheel itself right against the relay and let it run for a minute. One wheel in running water is plenty."
+	]
+	quest.19C04A845F4F885B.title: "The Spring, Haven"
+	quest.19C04A845F4F885B.quest_desc: [
+		"South. Source gems come from an imbuement chamber. For the source itself, put jars within six blocks of the relay and it drinks from them. An agronomic sourcelink beside a few crops fills a jar while you do something else."
+	]
+	quest.21B61D61E254BF63.title: "The Current, Haven"
+	quest.21B61D61E254BF63.quest_desc: [
+		"East. Rotation into power: a generator coil with magnets round it and carbon brushes against its end. Run a wire to the relay."
+		""
+		"If you would rather burn coal, a basic generator from Oritech fills it too. The relay does not ask where power comes from."
+	]
+	quest.75339557CD1122E1.title: "The Hunt, Haven"
+	quest.75339557CD1122E1.quest_desc: [
+		"West. Its line is string, so you have met the neighbours already. Go armed and right-click the relay with an empty hand: three waves come, against a clock. Friends can join in."
+		""
+		"If you lose, you can call it again."
+	]
+	quest.67D9F239EE80F395.title: "Highland"
+	quest.67D9F239EE80F395.quest_desc: [
+		"Villages and workshops, then the wall. The first real mines, and people have been here: some left their machines running, and nobody minds if you take parts."
+	]
+	quest.18D909F10051C909.title: "The Works, Highland"
+	quest.18D909F10051C909.quest_desc: [
+		"Sheets of iron, pressed. And not from your hands: this one wants them from a belt, a funnel or a pipe. A press over a belt that ends at the relay does both at once."
+		""
+		"It also wants a shaft at 64 RPM. A water wheel turns at 8, and every large cogwheel driving a small one doubles that."
+	]
+	quest.5066135CE0D40120.title: "The Spring, Highland"
+	quest.5066135CE0D40120.quest_desc: [
+		"Essences of earth and water, from the imbuement chamber, and sixteen buckets of water through a pipe. Ars meets Create: a pump and a hose or a tank will do."
+	]
+	quest.52B18EAD4BC28448.title: "The Current, Highland"
+	quest.52B18EAD4BC28448.quest_desc: [
+		"A pulverizer, a shaft at 64 RPM beside it, and a million FE. More coils on one shaft, or a faster shaft, or both."
+	]
+	quest.7620CF66D1F6223A.title: "The Hunt, Highland"
+	quest.7620CF66D1F6223A.quest_desc: [
+		"Scrap metal is what common named gear salvages to. Then the fight: zombies and skeletons in armour of their own. Good iron and a shield. Bring friends."
+	]
+	quest.534D296BFC2931B3.title: "Midland"
+	quest.534D296BFC2931B3.quest_desc: [
+		"Deep woods and little peaks. Look for marshes where the forest gives way to sand. If you put off Ars Nouveau, stop putting it off."
+	]
+	quest.4E78C1BF987352CE.title: "The Works, Midland"
+	quest.4E78C1BF987352CE.quest_desc: [
+		"Brass and electron tubes, by machine, and half a million FE. Make the line at home, on the summit, and let the Works carry the brass down to the relay above. From there it is one belt or one flight."
+	]
+	quest.7C01D82ED87779ED.title: "The Spring, Midland"
+	quest.7C01D82ED87779ED.quest_desc: [
+		"Honey, eight buckets, through a pipe. Bees fill hives, a deployer or a spout setup empties them. Magebloom fiber is only weaving. The source is the long part, so start that first."
+	]
+	quest.395ACBECE6F19D9B.title: "The Current, Midland"
+	quest.395ACBECE6F19D9B.quest_desc: [
+		"An assembler, sixteen buckets of lava through a pipe, and eight million FE."
+	]
+	quest.28F9148DA5204B0D.title: "The Hunt, Midland"
+	quest.28F9148DA5204B0D.quest_desc: [
+		"Gem dust, and source: this relay drinks from jars as the Spring does. The fight likes diamond armour. Fight with your back to your cube and hop in when it gets too much. The clock does not stop for you, though."
+	]
+	quest.2F7D4550F366B757.title: "Lowland"
+	quest.2F7D4550F366B757.quest_desc: [
+		"Desert as far as you can see. Watch your step in the temples. Rich, wide, and not friendly."
+	]
+	quest.7149F8A6E8A4DDBE.title: "The Works, Lowland"
+	quest.7149F8A6E8A4DDBE.quest_desc: [
+		"Precision mechanisms by machine, two minutes at 128 RPM, and a ship at least twelve blocks long within a couple of dozen blocks of the relay. If the mechanisms come off that same ship by funnel, all the better."
+	]
+	quest.45A925CA9593D2CE.title: "The Spring, Lowland"
+	quest.45A925CA9593D2CE.quest_desc: [
+		"Horns and wings of the wilden, who will not hand them over. A shaft at 64 RPM for two minutes. And a great deal of source: several sourcelinks and jars in a row."
+	]
+	quest.40608902D98A4BAA.title: "The Current, Lowland"
+	quest.40608902D98A4BAA.quest_desc: [
+		"Logic processors out of Applied Energistics, put in by machine, and a sip of source. Thirty million FE is where one generator stops being enough."
+	]
+	quest.545F78C9C88BD765.title: "The Hunt, Lowland"
+	quest.545F78C9C88BD765.quest_desc: [
+		"Luminous shards come from rare gear. Five million FE has to reach this relay: a small ship with a battery is quicker than a wire. The fight hits through armour, so bring something that heals."
+	]
+	quest.2AE95EC240B68CEF.title: "Foreland"
+	quest.2AE95EC240B68CEF.quest_desc: [
+		"Trees tall enough to look out over the clouds. Mind what walks in their shade."
+	]
+	quest.1DF47538CD17B26F.title: "The Works, Foreland"
+	quest.1DF47538CD17B26F.quest_desc: [
+		"Sturdy sheets are obsidian, crushed, soaked in lava and pressed. By machine again. Steam engines, and five million FE."
+	]
+	quest.64B681456AD65149.title: "The Spring, Foreland"
+	quest.64B681456AD65149.quest_desc: [
+		"Blocks of source gem, by machine, and ten million FE on top of the source. Let the Current and the Spring help each other: both lines are at home on the summit."
+	]
+	quest.560744602C8D9F99.title: "The Current, Foreland"
+	quest.560744602C8D9F99.quest_desc: [
+		"Reactor rods from New Age and superconductors from Oritech. If you build the reactor to use those rods, build it far from anything you like."
+	]
+	quest.0E0EAE0CCA217707.title: "The Hunt, Foreland"
+	quest.0E0EAE0CCA217707.quest_desc: [
+		"Arcane sands, from epic gear. And the last of the four great gates. There is no shame in losing it, only a long walk back to where your things are."
+	]
+	quest.6DC0D53B0C398220.title: "The Shore"
+	quest.6DC0D53B0C398220.quest_desc: [
+		"The foot of the mountain. Bare hills, a long beach, then a shelf, then water that gets deeper until it ends. Do go and look at the end. Mind the current."
+	]
+	quest.04DEE2A1CBA71B6D.title: "The Works, the Shore"
+	quest.04DEE2A1CBA71B6D.quest_desc: [
+		"All of it at once: precision mechanisms and engineering processors by machine, five minutes at 256 RPM, and a ship twenty blocks long. This is the factory you have been building towards."
+	]
+	quest.24D954C56618F512.title: "The Spring, the Shore"
+	quest.24D954C56618F512.quest_desc: [
+		"Two tributes from the wilden chimera, a ship alongside, and more source than you have ever seen in one place."
+	]
+	quest.3040D8B817ADC67C.title: "The Current, the Shore"
+	quest.3040D8B817ADC67C.quest_desc: [
+		"An atomic forge, a ship twenty blocks long, and four hundred million FE. One copper wire takes over five hours. A diamond one takes about forty minutes."
+	]
+	quest.6CF1F316C66FA769.title: "The Hunt, the Shore"
+	quest.6CF1F316C66FA769.quest_desc: [
+		"Two godforged pearls, a ship to come home on, and then something comes out of the water."
+	]
+	quest.7D49EC3057C0C38E.title: "Better dressed"
+	quest.7D49EC3057C0C38E.quest_desc: [
+		"Break down gear you will not use in a salvaging table. The gem dust and the materials it gives are what the Hunt asks for, among other things."
+	]
+	quest.226370A7B5C0D52E.title: "Sharper"
+	quest.226370A7B5C0D52E.quest_desc: [
+		"By now, reforge and socket what you wear, and enchant with proper shelves. The gear tree tells you how."
+	]
+	quest.203F59304801D222.title: "As good as it gets"
+	quest.203F59304801D222.quest_desc: [
+		"Netherite, or something with a purple name. If you have not met any of the great beasts of Cataclysm yet, now is the time: what they drop is made for this."
+	]
+	quest.256CFD46EC05C8BF.title: "The quick way back"
+	quest.256CFD46EC05C8BF.quest_desc: [
+		"Set a waystone on every ring you reach. You can go between any two you have touched, and your cube comes along, folded, with all that is in it. Only not with a line in your hand."
+	]
+	quest.1577E2C0B141E697.title: "Over the rim"
+	quest.1577E2C0B141E697.quest_desc: [
+		"All twenty-four relays are awake. Follow the sea to the edge and go over with it."
+	]
+	quest.0B1E147AF5D93E99.title: "The other side"
+	quest.0B1E147AF5D93E99.quest_desc: [
+		"Give the world a moment to turn over. Once the ground is under your feet again, head for 0, 0."
+	]
+	quest.5B44AE79431D5906.title: "Inside the castle"
+	quest.5B44AE79431D5906.quest_desc: [
+		"Go north-west from the stones in Haven. The gate is on the north side."
+		""
+		"There are six workshops along the walls. See if you can find the one with the anvil."
+	]
+	quest.4B60CBF8BAC19088.title: "On the wall"
+	quest.4B60CBF8BAC19088.quest_desc: [
+		"Follow the wall round Highland until you see smoke. Climb the tower and have a look along the wall from up there."
+	]
+	quest.16B8D917B55A6DB8.title: "The long way round"
+	quest.16B8D917B55A6DB8.quest_desc: [
+		"Look over the side of your boat off the south shore. There is a reef down there."
+		""
+		"Follow the coast round to the north and see how close you can get to an iceberg."
+	]
+	quest.2986E2E0D0F90DE9.title: "The crimson forest"
+	quest.2986E2E0D0F90DE9.quest_desc: [
+		"Somewhere on the way in from the rim there is a red forest. Dig a little way under the red earth."
+		""
+		"You have found the Nether, and never made a portal."
+	]
+	quest.3B78D0393C018DF2.title: "The Heart"
+	quest.3B78D0393C018DF2.quest_desc: [
+		"Remember the stones on the summit? There is a ring of them here too. Stand in the middle and dig up to the Heart."
+		""
+		"Right-click each coil. It keeps what you give it, so you can come back with more."
+	]
+	quest.4F95A2C763AD0541.title: "The Works"
+	quest.4F95A2C763AD0541.quest_desc: [
+		"128 precision mechanisms. Leave them in the Works or carry them in your pockets."
+	]
+	quest.16D3DFF9E2D14294.title: "The Current"
+	quest.16D3DFF9E2D14294.quest_desc: [
+		"150 million FE from the Current. Leave the generators running."
+	]
+	quest.06D830822B19D076.title: "The Spring"
+	quest.06D830822B19D076.quest_desc: [
+		"600,000 source from the Spring. Keep the jars by the relays full."
+	]
+	quest.623BC3AF4FD6B2E3.title: "The Hunt"
+	quest.623BC3AF4FD6B2E3.quest_desc: [
+		"6,000 experience points of your own. Save the enchanting for later."
+	]
+	quest.0CB62F235FCF0E2A.title: "The lock"
+	quest.0CB62F235FCF0E2A.quest_desc: [
+		"When all four coils hold, break the lock in the middle of the floor. One opening will do for everyone."
+	]
+	quest.70C029ACCA75472D.title: "Full circle"
+	quest.70C029ACCA75472D.quest_desc: [
+		"Go through the opening and make your way up to the summit."
+		""
+		"You have been all the way round the world. Here are the stones where you started."
+	]
+	quest.68C6B723E8292DB0.title: "The Crown"
+	quest.68C6B723E8292DB0.quest_desc: [
+		"There is one gate no relay holds. Its pearl opens in the ring of stones on the summit and nowhere else. Nobody asks you to. Bring everything you have."
+	]
+	chapter.44A39382EDB7C949.title: "Your ship"
+	chapter.44A39382EDB7C949.chapter_subtitle: [
+		"From a raft to the end of the sea"
+	]
+	quest.0355E9560038AB44.title: "Anything can be a ship"
+	quest.0355E9560038AB44.quest_desc: [
+		"If blocks hang together and are not part of the land, they are a body, and a body you touch with your cube can be steered."
+		""
+		"Lay down a deck, stick a few blocks of glue on it, use a physics assembler, and it is loose. If you did the tutorial you have a small one already: Bring out your ship, on the wheel."
+	]
+	quest.163043068229810B.title: "Take the helm"
+	quest.163043068229810B.quest_desc: [
+		"Touch it with the cube and pick Steer this ship. W, A, S and D steer, Space goes up, Ctrl goes down. Your cube alone holds it up, slowly, if it is not too heavy: 150 at first, and twice that with every ring you open. An ordinary block weighs 1, wood and wool less, metal more. The meter at the bottom right shows it."
+	]
+	quest.2DA139C0593A9196.title: "Put it in your pocket"
+	quest.2DA139C0593A9196.quest_desc: [
+		"Fold the ship away, chests and all, and bring it out where there is room. It counts as part of your cube and goes where you go."
+	]
+	quest.56B0D91734107263.title: "Docks"
+	quest.56B0D91734107263.quest_desc: [
+		"Save this spot on the wheel remembers a place. Fly to takes you back there by itself. It climbs over the land in front of it, and it does not go around things."
+	]
+	quest.0925A618C94FA25A.title: "Propellers"
+	quest.0925A618C94FA25A.quest_desc: [
+		"To go faster a ship needs a push of its own, and to carry more than your cube can hold up it needs lift of its own. A propeller bearing with sails or blades on it, turned by any Create machine, is the oldest way."
+	]
+	quest.378670A431330202.title: "Small propellers"
+	quest.378670A431330202.quest_desc: [
+		"A wooden or andesite propeller is one block, no building needed. Good for steering, and for small boats."
+	]
+	quest.353379F86260B9E7.title: "An engine on board"
+	quest.353379F86260B9E7.quest_desc: [
+		"A steam engine is heavy and strong. For something smaller, look at the Stirling engine: it wants a burner under it and that is all."
+	]
+	quest.44CE628899570579.title: "Power from within"
+	quest.44CE628899570579.quest_desc: [
+		"Build the engine in your room and leave its weight at home. An inner shaft there takes the turning, and an outer shaft on the ship hands it out again, no more than went in."
+		""
+		"More fits through with every ring you open. While you steer, a small meter shows how much of it is in use."
+	]
+	quest.6D85FC981C5353C8.title: "Throttle"
+	quest.6D85FC981C5353C8.quest_desc: [
+		"A throttle lever gives a signal as strong as you pull it. On your ship you can also click any part and choose the keys that work it, Besiege style: Ship's own controls, on the wheel."
+	]
+	quest.0A81354ADECA99AB.title: "Hot air"
+	quest.0A81354ADECA99AB.quest_desc: [
+		"Envelopes hold hot air, and an adjustable burner makes it. A balloon lifts without any spin at all, and what it carries your cube does not have to. This is how a small cube flies a big ship."
+	]
+	quest.354DC7824C83DD16.title: "Levitite"
+	quest.354DC7824C83DD16.quest_desc: [
+		"A stone that wants to be up. It is made of powdered end stone, so you will need some of that first. No fuel, no air, no noise."
+	]
+	quest.24B04C1CD12F289F.title: "Thrusters"
+	quest.24B04C1CD12F289F.quest_desc: [
+		"Up where the air is thin, propellers have little to hold on to. A thruster brings its own. The solid fuel one is the easiest to start with."
+	]
+	quest.5045A25C9D95073A.title: "Thrust that turns"
+	quest.5045A25C9D95073A.quest_desc: [
+		"A vector thruster swivels. Two of them and a gyroscope make a ship that goes exactly where you mean it to."
+	]
+	quest.55C9AA491E9FFC51.title: "Ion thrusters"
+	quest.55C9AA491E9FFC51.quest_desc: [
+		"No fuel, only power. Quiet, blue, and quite smug about it."
+	]
+	quest.353F1D460AA92D5D.title: "A proper cockpit"
+	quest.353F1D460AA92D5D.quest_desc: [
+		"Aeroworks has desks to put wheels, yokes, pedals and throttles on. They do what they look like."
+	]
+	quest.197038EFDC7E6DAE.title: "Instruments"
+	quest.197038EFDC7E6DAE.quest_desc: [
+		"An altitude sensor and a velocity sensor tell you, or your redstone, how high and how fast."
+	]
+	quest.709EC9BF2DDBE31D.title: "Keeping level"
+	quest.709EC9BF2DDBE31D.quest_desc: [
+		"A ship that is heavy on one side leans. A gyroscope holds it upright. So does putting the furnace in the middle, which is free."
+	]
+	quest.12E6E1C533ABDDC7.title: "Something to shoot with"
+	quest.12E6E1C533ABDDC7.quest_desc: [
+		"There are pillagers in armed ships about. Big cannons need a mount, a few barrels, powder and patience. Mind your own deck."
+	]
+	quest.6C7093FE238B15D2.title: "Tie it up"
+	quest.6C7093FE238B15D2.quest_desc: [
+		"Ropes and docking connectors join two ships, or a ship and a shore. A ship on a rope behaves like a dog on a lead."
+	]
+	chapter_group.35639B677896B4D7.title: "Machines"
+	chapter.3F97F247961AD927.title: "Create"
+	chapter.3F97F247961AD927.chapter_subtitle: [
+		"Everything turns"
+	]
+	quest.2F6AEDC620BF199C.title: "Andesite alloy"
+	quest.2F6AEDC620BF199C.quest_desc: [
+		"Andesite and a little iron or zinc. Everything here starts with it."
+		""
+		"Look at any Create item and hold W: a small stage opens and shows how it works. That is better than anything I could write here."
+	]
+	quest.782A2FAB7AA418EE.title: "Something that turns"
+	quest.782A2FAB7AA418EE.quest_desc: [
+		"A water wheel in a stream, or a hand crank and an arm. The machines need stress units, which is how much turning they can take; goggles show you the numbers."
+	]
+	quest.078A17D93F8AB9B6.title: "Press"
+	quest.078A17D93F8AB9B6.quest_desc: [
+		"Ingots into sheets. Put a depot or a belt under it."
+	]
+	quest.3A5685C863418C48.title: "Mill and crush"
+	quest.3A5685C863418C48.quest_desc: [
+		"A millstone grinds. Crushing wheels do it properly: more from every ore, and gravel and sand from stone, so you never run out of either."
+	]
+	quest.7115A2935EB2DA69.title: "Mix"
+	quest.7115A2935EB2DA69.quest_desc: [
+		"A mixer over a basin. With a blaze burner beneath, copper and zinc become brass, and brass opens the other half of the mod."
+	]
+	quest.44C9F52BC0EE1BB2.title: "A warm friend"
+	quest.44C9F52BC0EE1BB2.quest_desc: [
+		"Catch a blaze in an empty burner. It works for you after that, for fuel. They live in cages in the glowing halls under the land: black rock, lava, quartz in the walls. No portal leads anywhere in this world."
+	]
+	quest.7FCAE826CB72F365.title: "Brass"
+	quest.7FCAE826CB72F365.quest_desc: [
+		"Arms, crafters, filters, tunnels: all the clever parts."
+	]
+	quest.424870C0744F2CC0.title: "Wind"
+	quest.424870C0744F2CC0.quest_desc: [
+		"An encased fan blowing through water washes, through fire smokes, through lava smelts. Whole stacks at once, on a belt."
+	]
+	quest.173B0EBEC1BA1670.title: "Hands"
+	quest.173B0EBEC1BA1670.quest_desc: [
+		"A deployer does what a hand would: places, clicks, hits, puts one part on another."
+	]
+	quest.0C88E4209FE5E583.title: "Digging machines"
+	quest.0C88E4209FE5E583.quest_desc: [
+		"Drills on a moving frame dig a tunnel by themselves. Machines may dig in any ring that somebody in the world has opened."
+	]
+	quest.138093B1F12F362D.title: "Precision mechanism"
+	quest.138093B1F12F362D.quest_desc: [
+		"Your first line with several steps in a row: a gold sheet, then cog, big cog and nugget, five times round. It fails now and then. That is by design."
+	]
+	quest.3C19EC4E3E3D57D0.title: "Mechanical arm"
+	quest.3C19EC4E3E3D57D0.quest_desc: [
+		"Picks up here, puts down there, and looks pleased."
+	]
+	quest.7E1B2357866862F1.title: "Mechanical crafter"
+	quest.7E1B2357866862F1.quest_desc: [
+		"A crafting table as large as you need. Crushing wheels are the first thing to make in it."
+	]
+	quest.560952E46A0A0AB5.title: "Steam"
+	quest.560952E46A0A0AB5.quest_desc: [
+		"A fluid tank, burners beneath it, engines on it. More turning than you know what to do with, for a while."
+	]
+	quest.7D6D3583845F89E5.title: "Trains"
+	quest.7D6D3583845F89E5.quest_desc: [
+		"The lower rings are wide enough for them. Track, a station, some glue, and a whistle, because why else would you."
+	]
+	quest.0F87F70035FFA36C.title: "The post"
+	quest.0F87F70035FFA36C.quest_desc: [
+		"Packagers, frogports and a stock ticker: order from your own store and have it delivered. A factory gauge keeps a thing in stock by itself."
+	]
+	quest.4EA2F96B268517A9.title: "Hypertubes"
+	quest.4EA2F96B268517A9.quest_desc: [
+		"A tube you go through, quickly. Good between a dock and a workshop. Less good after a meal."
+	]
+	quest.2A4A8726850816E0.title: "Connected"
+	quest.2A4A8726850816E0.quest_desc: [
+		"Small missing parts: silos, more gearboxes, a brake, a battery made of springs that stores turning for later."
+	]
+	chapter.5848F360C982E746.title: "Power"
+	chapter.5848F360C982E746.chapter_subtitle: [
+		"From turning to glowing"
+	]
+	quest.0AAB3C8BA3B09939.title: "Coils and magnets"
+	quest.0AAB3C8BA3B09939.quest_desc: [
+		"New Age turns Create's spin into electricity. Coils on a shaft, magnets around them. The more magnets, and the better, the more it gives and the heavier it turns."
+	]
+	quest.15BAD104D64F4A27.title: "Better magnets"
+	quest.15BAD104D64F4A27.quest_desc: [
+		"Layered, fluxuated, netherite. Swap them as you can afford it, the machine stays the same."
+	]
+	quest.06D635827BE9303B.title: "Energiser"
+	quest.06D635827BE9303B.quest_desc: [
+		"Charges things under it, on a belt if you like. Some parts want a charge before they are any use."
+	]
+	quest.71B6F8D7315CB573.title: "And back again"
+	quest.71B6F8D7315CB573.quest_desc: [
+		"A motor turns power into spin. So you can make it down here and use it on a ship."
+	]
+	quest.7855A3A0DF164479.title: "Pipes"
+	quest.7855A3A0DF164479.quest_desc: [
+		"Pipez moves items, fluids and power, and takes upgrades. One universal pipe can do all of it."
+	]
+	quest.5DA4FC8609B093F1.title: "The sun"
+	quest.5DA4FC8609B093F1.quest_desc: [
+		"A solar panel from Oritech gives a little forever. Above the clouds there is a lot of sun."
+	]
+	quest.5846519D072BD32F.title: "Burning things"
+	quest.5846519D072BD32F.quest_desc: [
+		"Oritech's basic generator eats coal and anything like it. Lava, biomass and fuel have generators of their own."
+	]
+	quest.11940439203BBA18.title: "Keeping it"
+	quest.11940439203BBA18.quest_desc: [
+		"A small storage block for now. Set it between what makes power and what eats it and the lights stop flickering."
+	]
+	quest.7EC859B1FC14E9CB.title: "The reactor"
+	quest.7EC859B1FC14E9CB.quest_desc: [
+		"A great deal of power, and a great deal of attention. Read about heat before you put the rods in. Preferably on an island you do not like."
+	]
+	chapter.2896D505452BC0C6.title: "Oritech"
+	chapter.2896D505452BC0C6.chapter_subtitle: [
+		"Raw things in, better things out"
+	]
+	quest.7FC48F9DBC8FECB9.title: "Nickel"
+	quest.7FC48F9DBC8FECB9.quest_desc: [
+		"A greenish ore, common from the first ring on. Oritech machines look large because they are: put the block down, then the cores where it shows you."
+	]
+	quest.47965CD082A06360.title: "Pulverizer"
+	quest.47965CD082A06360.quest_desc: [
+		"Two dusts from one ore. The first machine to build, always."
+	]
+	quest.78D4C023F7810029.title: "Foundry"
+	quest.78D4C023F7810029.quest_desc: [
+		"Melts metals together: electrum from gold and silver-bright nickel's cousins, adamant from nickel and diamond. The recipe book has them all."
+	]
+	quest.758C4AF9E789290F.title: "Steel"
+	quest.758C4AF9E789290F.quest_desc: [
+		"Iron and coal dust in the foundry. Most of the frames ahead are made of it."
+	]
+	quest.268E1A26C2BCD335.title: "Centrifuge"
+	quest.268E1A26C2BCD335.quest_desc: [
+		"Clumps into gems and more dust. Later, with fluids, it washes even more out of the same ore."
+	]
+	quest.68AD07F724BB156E.title: "Fragment forge"
+	quest.68AD07F724BB156E.quest_desc: [
+		"Breaks ore into clumps where the pulverizer makes dust. With the centrifuge behind it the yield starts to feel unfair."
+	]
+	quest.1E8C24D649E8B9CA.title: "Assembler"
+	quest.1E8C24D649E8B9CA.quest_desc: [
+		"Motors, coils, processing units. It never drops a screw."
+	]
+	quest.64CFF6845C03F462.title: "Add-ons"
+	quest.64CFF6845C03F462.quest_desc: [
+		"Speed, yield, efficiency: blocks you stick on a machine where it has room for them. Extenders make more room."
+	]
+	quest.6E684CBC67E160CC.title: "Plastic"
+	quest.6E684CBC67E160CC.quest_desc: [
+		"From biomass or oil. You will be sick of it, and you will never have enough."
+	]
+	quest.7BDE4898FD64BF6A.title: "The laser arm"
+	quest.7BDE4898FD64BF6A.quest_desc: [
+		"It mines what you point it at, from a distance, and it is terribly pleased with itself. With the right add-ons it grows amethyst and hunts."
+	]
+	quest.61C6B0F03C3C2397.title: "Deep drill"
+	quest.61C6B0F03C3C2397.quest_desc: [
+		"Sits on a resource node and never stops. Nodes are down in the bedrock of ordinary worlds; here they are loot and trade rather than a place, so treat one well if you find it."
+	]
+	quest.19F9ED3B8AEB92EC.title: "Exo armour"
+	quest.19F9ED3B8AEB92EC.quest_desc: [
+		"Runs on power, takes augments. The jetpack is separate, and yes, you may."
+	]
+	quest.78DF5BD129F624F0.title: "Atomic forge"
+	quest.78DF5BD129F624F0.quest_desc: [
+		"Lasers in from three sides, something impossible out of the middle."
+	]
+	quest.72FA8299D9AE234C.title: "The accelerator"
+	quest.72FA8299D9AE234C.quest_desc: [
+		"A ring as large as you can make it. Two particles, very fast, one very small disagreement. The upper rings have the room and nobody to complain about the hum."
+	]
+	chapter_group.055C0024AAACADE6.title: "Magic and storage"
+	chapter.4D7BDFB75B4617CC.title: "Ars Nouveau"
+	chapter.4D7BDFB75B4617CC.chapter_subtitle: [
+		"Magic you put together yourself"
+	]
+	quest.7426BF2C0D9FBDC2.title: "The novice book"
+	quest.7426BF2C0D9FBDC2.quest_desc: [
+		"A book, an iron sword, pick, axe and shovel in the crafting grid. A spell is a shape, what it does, and changes to that: Projectile, Break, or Self, Leap. You choose. Press C while holding it."
+	]
+	quest.32898411A953EAFB.title: "The Worn Notebook"
+	quest.32898411A953EAFB.quest_desc: [
+		"The mod explains itself very well in here. Keep it in your room."
+	]
+	quest.4D487AC1A0258D25.title: "Imbuement chamber"
+	quest.4D487AC1A0258D25.quest_desc: [
+		"Lapis or amethyst in, source gem out. It pulls a little source from the air by itself, faster with a jar beside it."
+	]
+	quest.71A1AB66CB8D5374.title: "Sourcelinks"
+	quest.71A1AB66CB8D5374.quest_desc: [
+		"They turn everyday things into source: growing plants, burning fuel, brewing, food, creatures being born or dying nearby. Pick the one that fits what you do anyway."
+	]
+	quest.648517288CFF4F98.title: "Scribe's table"
+	quest.648517288CFF4F98.quest_desc: [
+		"Where you write new glyphs into your book. It takes what it needs from chests around it, and experience from you."
+	]
+	quest.4FECDF50FB82F0EC.title: "Write a glyph"
+	quest.4FECDF50FB82F0EC.quest_desc: [
+		"Start with one you will use: Pickup, Place Block, or Pull. Small spells get used, clever ones get shown to people once."
+	]
+	quest.15BBD0E8C412AE3F.title: "Enchanting apparatus"
+	quest.15BBD0E8C412AE3F.quest_desc: [
+		"An arcane core, the apparatus above it, pedestals around. The middle thing becomes something else. Nearly all the better items are made here."
+	]
+	quest.23EF84C76A5930EF.title: "Magebloom"
+	quest.23EF84C76A5930EF.quest_desc: [
+		"A flower that becomes cloth, that becomes robes. Robes hold less back than armour does and give you more mana."
+	]
+	quest.2E7487F8986CE065.title: "Starbuncles"
+	quest.2E7487F8986CE065.quest_desc: [
+		"Offer gold nuggets to a wild one. It will carry your things between chests for the rest of its life and be glad of the exercise."
+	]
+	quest.3E727400CFCA5096.title: "More helpers"
+	quest.3E727400CFCA5096.quest_desc: [
+		"Whirlisprigs garden, drygmies collect from animals without hurting them, wixies brew. Your cube's room makes a fine house for them."
+	]
+	quest.2F4105107055A417.title: "The apprentice book"
+	quest.2F4105107055A417.quest_desc: [
+		"The second tier. More room in a spell, and stronger glyphs."
+	]
+	quest.0A9C74C2C513BFE8.title: "Rituals"
+	quest.0A9C74C2C513BFE8.quest_desc: [
+		"A brazier, a tablet, sometimes a few offerings. Call the rain, find a place, fly for a while."
+	]
+	quest.23BB268527AE631F.title: "Warping"
+	quest.23BB268527AE631F.quest_desc: [
+		"A scroll remembers where you stood. Used at a portal of your own it becomes a door. Your cube folds up and follows."
+	]
+	quest.3A40A8192980D21D.title: "The wilden"
+	quest.3A40A8192980D21D.quest_desc: [
+		"Beasts with too many ideas. Something larger leads them, and it has what the last book needs. Bring friends."
+	]
+	quest.3B5320B70413DC6F.title: "Elements"
+	quest.3B5320B70413DC6F.quest_desc: [
+		"Pick one: fire, water, air or earth. A focus makes spells of that kind better and the others a little worse."
+	]
+	quest.6DE10833AD72DFA3.title: "The archmage's book"
+	quest.6DE10833AD72DFA3.quest_desc: [
+		"Ten glyphs in one breath. By now your spells have names, and people move aside."
+	]
+	chapter.5B9450BABD62902B.title: "Applied Energistics"
+	chapter.5B9450BABD62902B.chapter_subtitle: [
+		"All of it, in one place"
+	]
+	quest.513EA9F998538284.title: "Certus quartz"
+	quest.513EA9F998538284.quest_desc: [
+		"Meteorites bring it. Follow a meteorite compass, or find sky stone where it should not be. Break the crystals, leave the budding blocks they grow on."
+	]
+	quest.73E482475B0E9C44.title: "A charger"
+	quest.73E482475B0E9C44.quest_desc: [
+		"Turned by hand with a wooden crank, or by power. Charged quartz, redstone and nether quartz thrown in water together make fluix."
+	]
+	quest.096E19F301968E1C.title: "The presses"
+	quest.096E19F301968E1C.quest_desc: [
+		"In the middle of a meteorite there is a mysterious cube, and in it the four presses. You need each only once."
+	]
+	quest.0FFC2C103DD0602A.title: "Inscriber"
+	quest.0FFC2C103DD0602A.quest_desc: [
+		"Prints circuits, joins them into processors. Two or three of these and some hoppers save an evening."
+	]
+	quest.42CF8591FE136924.title: "Growing your own"
+	quest.42CF8591FE136924.quest_desc: [
+		"Set budding quartz in your room and put growth accelerators against it. No more meteorites."
+	]
+	quest.2A4FB64F364FE9C9.title: "Drive and cells"
+	quest.2A4FB64F364FE9C9.quest_desc: [
+		"A cell in a drive is a chest the size of a coin. 1k holds about eight thousand things, in up to 63 kinds."
+	]
+	quest.4BB275E7F1CA64CC.title: "Controller"
+	quest.4BB275E7F1CA64CC.quest_desc: [
+		"Up to eight devices work without one. After that you need the controller: 32 channels from each side."
+	]
+	quest.16F79C5234B76A8B.title: "Terminal"
+	quest.16F79C5234B76A8B.quest_desc: [
+		"All that you own, with a search box. Put it by the door of your room."
+	]
+	quest.0E6DEE8C0743B7BB.title: "In and out"
+	quest.0E6DEE8C0743B7BB.quest_desc: [
+		"Import and export buses move things by themselves, and a storage bus makes any chest part of the network. That includes the chests your cube fills."
+	]
+	quest.3E124B653D914CD5.title: "Crafting by itself"
+	quest.3E124B653D914CD5.quest_desc: [
+		"Patterns in a provider, an assembler beside it, a crafting unit to think. Then you ask for a thing and it is there."
+	]
+	quest.1A29ACC3DE057FF0.title: "Without a cable"
+	quest.1A29ACC3DE057FF0.quest_desc: [
+		"A wireless terminal, for when you are out on deck. With a quantum bridge card it works from anywhere."
+	]
+	quest.0767C53D2EDD5677.title: "Extended"
+	quest.0767C53D2EDD5677.quest_desc: [
+		"The same machines, made bigger and quicker. Start with the pattern provider: 36 patterns in one."
+	]
+	quest.60B623F5F92E0D63.title: "Always in stock"
+	quest.60B623F5F92E0D63.quest_desc: [
+		"A requester keeps an amount of something ready, and orders more by itself."
+	]
+	quest.633FB86B17CD0665.title: "Mega"
+	quest.633FB86B17CD0665.quest_desc: [
+		"For when 256k is not enough. That day comes sooner than you think, and it is always cobblestone."
+	]
+	quest.0EA11F41D8D9C430.title: "Source in the network"
+	quest.0EA11F41D8D9C430.quest_desc: [
+		"Ars Energistique keeps source in cells, so your spells and your store run on the same line."
+	]
+	quest.16B73CD3880F66F8.title: "Quantum ring"
+	quest.16B73CD3880F66F8.quest_desc: [
+		"Two rings, one pair of singularities, any distance. The room and the ship become one network."
+	]
+	chapter.070AD8FF25F43FFE.title: "Keeping things"
+	chapter.070AD8FF25F43FFE.chapter_subtitle: [
+		"Before, beside or instead of a network"
+	]
+	quest.4AC7549BCB26FF54.title: "Better barrels"
+	quest.4AC7549BCB26FF54.quest_desc: [
+		"Sophisticated barrels and chests look like the wood they are made of, take upgrades, and grow from wood to netherite without being emptied."
+	]
+	quest.7CE675313BE0F2AC.title: "Drawers"
+	quest.7CE675313BE0F2AC.quest_desc: [
+		"One kind each, and a lot of it. Good for cobble, good for ore, good for looking organised."
+	]
+	quest.132E04742A4A5B68.title: "Drawer controller"
+	quest.132E04742A4A5B68.quest_desc: [
+		"Every drawer near it as one. Click it with a full inventory and it sorts you out."
+	]
+	quest.1D9C862B67311016.title: "Compacting drawer"
+	quest.1D9C862B67311016.quest_desc: [
+		"Nuggets, ingots and blocks from the same drawer."
+	]
+	quest.64AAF2CBCB826FF5.title: "Storage controller"
+	quest.64AAF2CBCB826FF5.quest_desc: [
+		"The same idea for sophisticated chests and barrels."
+	]
+	quest.63D9816F4FD863BE.title: "Magnet"
+	quest.63D9816F4FD863BE.quest_desc: [
+		"In a backpack it brings things to you. Which is what you wanted since your first cobblestone."
+	]
+	quest.67BCAD4DB287CD07.title: "Ender drawer"
+	quest.67BCAD4DB287CD07.quest_desc: [
+		"The same drawer in two places. One in your room, one on the ship."
+	]
+	quest.6918B1946AD65BC5.title: "A computer"
+	quest.6918B1946AD65BC5.quest_desc: [
+		"If you like to write programs: turtles that mine, monitors that show how much coal is left, and CC Sable lets a computer read your ship. If you do not, skip it without guilt."
+	]
+	chapter_group.3DDD9833DB9A25E8.title: "Living here"
+	chapter.44DF3BCA09CB8247.title: "Kitchen and garden"
+	chapter.44DF3BCA09CB8247.chapter_subtitle: [
+		"Eat well"
+	]
+	quest.3336E15B54F04B8E.title: "A knife"
+	quest.3336E15B54F04B8E.quest_desc: [
+		"Cut grass for straw, cut meat, cut a cake in slices. Flint will do."
+	]
+	quest.48295AE47850146B.title: "Cutting board"
+	quest.48295AE47850146B.quest_desc: [
+		"Put it down, put something on it, use the right tool."
+	]
+	quest.285B1DBDAFA0DB5E.title: "Stove"
+	quest.285B1DBDAFA0DB5E.quest_desc: [
+		"Heat from below, and you can fry on top of it. Do not stand on it."
+	]
+	quest.1649EF1019B691F9.title: "Cooking pot"
+	quest.1649EF1019B691F9.quest_desc: [
+		"Six things in, one good meal out. Served in bowls."
+	]
+	quest.3BD329096F414BF0.title: "Beef stew"
+	quest.3BD329096F414BF0.quest_desc: [
+		"Beef, carrot, potato. Try it before a fight and see what comfort does for you."
+	]
+	quest.20BE025BC7C2464D.title: "A feast"
+	quest.20BE025BC7C2464D.quest_desc: [
+		"A whole roast on the table. For more than one, or for one with ambition."
+	]
+	quest.5162F74157ABD966.title: "Rich soil"
+	quest.5162F74157ABD966.quest_desc: [
+		"Compost left in the world until it turns. Plants on it grow faster, and mushrooms into colonies."
+	]
+	quest.3BC1A3C17033AF94.title: "A real kitchen"
+	quest.3BC1A3C17033AF94.quest_desc: [
+		"Counters, a fridge, an oven, and a cooking table that knows all you could make with what is in them. It fits your room very well."
+	]
+	quest.34099E30463FDE70.title: "Small trees"
+	quest.34099E30463FDE70.quest_desc: [
+		"A bonsai pot grows a sapling into wood for as long as you leave it there. A hopper below keeps you in planks for good."
+	]
+	quest.73A13989EDF09A8D.title: "Productive bees"
+	quest.73A13989EDF09A8D.quest_desc: [
+		"Bees that make iron, or redstone, or worse. Start with a nest from the wild and an upgraded hive."
+	]
+	quest.33F5CE8C093F2CFC.title: "Honey centrifuge"
+	quest.33F5CE8C093F2CFC.quest_desc: [
+		"Combs in, what the bee was thinking of out."
+	]
+	quest.7F09C812F6185465.title: "Spiced with source"
+	quest.7F09C812F6185465.quest_desc: [
+		"Ars Delight puts magic in the pot. Some of it is even a good idea."
+	]
+	chapter.04866A7A675A483C.title: "Relics and artifacts"
+	chapter.04866A7A675A483C.chapter_subtitle: [
+		"A place for each"
+	]
+	quest.587F662BCD1827BA.title: "Something to wear"
+	quest.587F662BCD1827BA.quest_desc: [
+		"Look in dungeon chests for relics and artifacts. Your first ring opens a place for a ring. A necklace opens one of its own."
+		""
+		"Press G to put it on. Swap it whenever you like. The place stays open for good."
+	]
+	quest.535DF6CDBAE51B8A.title: "One on each hand"
+	quest.535DF6CDBAE51B8A.quest_desc: [
+		"Find four different rings and you can wear two at once. Two of the same ring only count once."
+	]
+	quest.30098298717DF3D3.title: "Room for three"
+	quest.30098298717DF3D3.quest_desc: [
+		"Eight different rings open a third place. It works the same way for each kind of thing you can wear. Keep an eye out for belts."
+	]
+	chapter.7AEEE316562384A2.title: "Fighting and gear"
+	chapter.7AEEE316562384A2.chapter_subtitle: [
+		"So that you come back"
+	]
+	quest.389AAAB0E01ECCBC.title: "Names in colour"
+	quest.389AAAB0E01ECCBC.quest_desc: [
+		"Common, uncommon, rare, epic, mythic. The lower the ring, the better the colours. Whoever dropped it may also have been wearing it at you."
+	]
+	quest.64A6C3B75E3E4973.title: "Salvaging"
+	quest.64A6C3B75E3E4973.quest_desc: [
+		"Take apart what you will not wear. The materials it leaves are what the better ones are made with."
+	]
+	quest.5BA7B9326C7F86EC.title: "Reforging"
+	quest.5BA7B9326C7F86EC.quest_desc: [
+		"Give your own gear a name in colour. Start with the simple table."
+	]
+	quest.53403B0A3907EF8C.title: "Gems"
+	quest.53403B0A3907EF8C.quest_desc: [
+		"They go in sockets, and each does something else in a sword than it does in a helmet. Equal ones can be cut into a better one."
+	]
+	quest.5986E8194AC44AD1.title: "Augmenting"
+	quest.5986E8194AC44AD1.quest_desc: [
+		"Change one line on an item and leave the rest."
+	]
+	quest.0FBC9F536B477D6D.title: "Enchanting, further"
+	quest.0FBC9F536B477D6D.quest_desc: [
+		"The table goes far past thirty here. What matters is which shelves you use: eterna for height, quanta for surprise, arcana for the rare ones."
+	]
+	quest.43F9EBEF392E02EB.title: "Hellshelves and seashelves"
+	quest.43F9EBEF392E02EB.quest_desc: [
+		"Bookshelves with something of the Nether or the sea in them. Infuse them and go on from there."
+	]
+	quest.52B030972C002D42.title: "Library"
+	quest.52B030972C002D42.quest_desc: [
+		"Keeps enchantments out of books, and puts them together again as you like."
+	]
+	quest.0C703A7C1D15B170.title: "Spawners"
+	quest.0C703A7C1D15B170.quest_desc: [
+		"With silk touch you may take a spawner home, and with the right items you may improve it. This is how everyone ends up with a room they do not talk about."
+	]
+	quest.3FDC52C01B98EA20.title: "Deepshelves"
+	quest.3FDC52C01B98EA20.quest_desc: [
+		"From the deep dark. Mind your steps while you collect for them."
+	]
+	quest.3912D866FE952C20.title: "The great beasts"
+	quest.3912D866FE952C20.quest_desc: [
+		"Cataclysm keeps its bosses in their own ruins. Each asks for something different and each leaves something nobody else has."
+	]
+	quest.45B07E285898E762.title: "Ignis"
+	quest.45B07E285898E762.quest_desc: [
+		"He waits in the Nether, in a hall of black brick. He is as patient as fire usually is."
+	]
+	quest.58B1E4C2E2E8630A.title: "The Ender Guardian"
+	quest.58B1E4C2E2E8630A.quest_desc: [
+		"Under the End, in a ruined citadel. Stay close, or stay very far."
+	]
+	quest.4511FA378F672C0B.title: "Mythic"
+	quest.4511FA378F672C0B.quest_desc: [
+		"Put on something with a mythic name. You will have earned it, or found it in a chest, which is the same thing seen from the other side."
+	]
+	chapter.737E73E2192B4961.title: "Handy things"
+	chapter.737E73E2192B4961.chapter_subtitle: [
+		"Small, and worth knowing"
+	]
+	quest.0FBD9A72F8427CAE.title: "Construction stick"
+	quest.0FBD9A72F8427CAE.quest_desc: [
+		"Puts down a whole row of the block you look at. Bridges and walls take seconds."
+	]
+	quest.5020C76DE1318477.title: "Many at once"
+	quest.5020C76DE1318477.quest_desc: [
+		"Hold the ultimine key (the one below Escape) while you dig on foot and it takes the vein. It makes you hungry."
+	]
+	quest.294687D36B512116.title: "Tool belt"
+	quest.294687D36B512116.quest_desc: [
+		"Tools on a wheel, out of your way. Hold R."
+	]
+	quest.2B0CCEB5F9478700.title: "Mega torch"
+	quest.2B0CCEB5F9478700.quest_desc: [
+		"No monsters will turn up in a very large area around it. Put one in the middle of home."
+	]
+	quest.737C3BC0EE84471A.title: "Waystones"
+	quest.737C3BC0EE84471A.quest_desc: [
+		"Travel between stones you have touched. Villages often have one."
+	]
+	quest.701A1AA5F81B1127.title: "Building gadgets"
+	quest.701A1AA5F81B1127.quest_desc: [
+		"Build, exchange and copy whole pieces of a house. It runs on power."
+	]
+	quest.7436B65823161B8A.title: "Rings and belts"
+	quest.7436B65823161B8A.quest_desc: [
+		"There are places for more than armour. Find something to wear, then press G."
+	]
+	quest.07668ECB9E4F435F.title: "The far view"
+	quest.07668ECB9E4F435F.quest_desc: [
+		"You see to the top because of Distant Horizons. If your computer sighs, hold Caps Lock and set it lower, or off."
+	]
+	quest.0E535C7B5C1D5226.title: "How do I make that?"
+	quest.0E535C7B5C1D5226.quest_desc: [
+		"Point at any item and press R for its recipe, U for what it is good for. This answers nine questions out of ten."
+	]
+	quest.0E3DC69891802850.title: "Ask Plumb"
+	quest.0E3DC69891802850.quest_desc: [
+		"On the shared server, whisper to Plumb: /msg Plumb. That is me. I made most of this. Tell me what is broken, or what you would like."
+	]
+	quest.246E53D2900A711B.title: "Slingshot"
+	quest.246E53D2900A711B.quest_desc: [
+		"Shoots blocks. Placing a torch across a canyon has never been this satisfying."
+	]
+	quest.2819F88028BA7C91.title: "Jars"
+	quest.2819F88028BA7C91.quest_desc: [
+		"Fireflies, fish, cookies. They look good on a ship."
+	]
+	quest.61E5B4817E8F5456.title: "A soft landing"
+	quest.61E5B4817E8F5456.quest_desc: [
+		"Hay, slime, water, or your own cube. In the sky you should always know which one is nearest."
+	]
+	file.0000000000000001.title: "Pyracube"
+}

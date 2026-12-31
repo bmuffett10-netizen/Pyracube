@@ -1,0 +1,309 @@
+{
+	default_hide_dependency_lines: false
+	default_min_width: 230
+	default_quest_shape: ""
+	filename: "cube"
+	group: "5C456A6535605562"
+	icon: {
+		id: "compactmachines:personal_shrinking_device"
+	}
+	id: "5298DE906D649DB3"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:slime_block"
+			}
+			id: "5B2ECE1959AB3E58"
+			rewards: [{
+				count: 4
+				id: "4620D080A4F18024"
+				item: {
+					count: 1
+					id: "minecraft:slime_ball"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 2.0d
+			tasks: [{
+				advancement: "pyracube:cube/become"
+				criterion: ""
+				id: "2FDA03CD8CD7C429"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5B2ECE1959AB3E58"]
+			icon: {
+				id: "minecraft:leather_boots"
+			}
+			id: "26681CBA0BFFB181"
+			tasks: [{
+				advancement: "pyracube:cube/walk"
+				criterion: ""
+				id: "3A96C0D851739B5D"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: -3.4d
+		}
+		{
+			dependencies: ["5B2ECE1959AB3E58"]
+			icon: {
+				id: "minecraft:feather"
+			}
+			id: "3A170C24C2D253DB"
+			rewards: [{
+				count: 8
+				id: "02D61B73375C2530"
+				item: {
+					count: 1
+					id: "minecraft:feather"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				advancement: "pyracube:cube/airjump"
+				criterion: ""
+				id: "60FF3F07F055E19D"
+				type: "advancement"
+			}]
+			x: 2.4d
+			y: -2.4d
+		}
+		{
+			dependencies: ["5B2ECE1959AB3E58"]
+			icon: {
+				id: "minecraft:hopper"
+			}
+			id: "535FFD1AF63D88B7"
+			rewards: [{
+				count: 4
+				id: "395B8B27EA7E4D20"
+				item: {
+					count: 1
+					id: "minecraft:chest"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				advancement: "pyracube:cube/absorb_64"
+				criterion: ""
+				id: "24820C7DB903726E"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 3.4d
+		}
+		{
+			dependencies: ["5B2ECE1959AB3E58"]
+			icon: {
+				id: "minecraft:oak_door"
+			}
+			id: "178B9821662B446F"
+			rewards: [
+				{
+					count: 4
+					id: "1ADA4714CF88F136"
+					item: {
+						count: 1
+						id: "minecraft:chest"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1BE18E3D0DD4BD30"
+					item: {
+						count: 1
+						id: "minecraft:lantern"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				advancement: "pyracube:cube/room"
+				criterion: ""
+				id: "15F3A4229BB19B11"
+				type: "advancement"
+			}]
+			x: 2.4d
+			y: 2.4d
+		}
+		{
+			dependencies: ["178B9821662B446F"]
+			id: "3B3DC72E12CCA962"
+			rewards: [{
+				count: 2
+				id: "4148D29DE4323AE7"
+				item: {
+					count: 1
+					id: "create:andesite_funnel"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "2D56D7F27468F2E4"
+				item: { count: 1, id: "minecraft:hopper" }
+				type: "item"
+			}]
+			x: 3.4d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5B2ECE1959AB3E58"]
+			icon: {
+				id: "minecraft:bricks"
+			}
+			id: "20BD3B2DDCF4F7F2"
+			rewards: [{
+				id: "014CF277A9B37AED"
+				item: {
+					count: 1
+					id: "create:super_glue"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				advancement: "pyracube:cube/build"
+				criterion: ""
+				id: "546AA898BFDE1C8B"
+				type: "advancement"
+			}]
+			x: -2.4d
+			y: 2.4d
+		}
+		{
+			dependencies: ["26681CBA0BFFB181"]
+			icon: {
+				id: "minecraft:snowball"
+			}
+			id: "17D13833C0A0ABFF"
+			rewards: [{
+				count: 2
+				id: "2DF3267D1CBB06F4"
+				item: {
+					count: 1
+					id: "minecraft:ender_pearl"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				advancement: "pyracube:cube/throw"
+				criterion: ""
+				id: "6A81858BECBB452E"
+				type: "advancement"
+			}]
+			x: -2.4d
+			y: -2.4d
+		}
+		{
+			dependencies: ["5B2ECE1959AB3E58"]
+			icon: {
+				id: "minecraft:painting"
+			}
+			id: "0E4BB71DFEE8D34F"
+			tasks: [{
+				id: "525F993FEC8F3812"
+				type: "checkmark"
+			}]
+			x: -3.4d
+			y: 0.0d
+		}
+		{
+			dependencies: ["26681CBA0BFFB181"]
+			icon: {
+				id: "minecraft:elytra"
+			}
+			id: "05FA5D5F44682805"
+			rewards: [{
+				count: 2
+				id: "31425F2E6F418864"
+				item: {
+					count: 1
+					id: "minecraft:golden_apple"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				advancement: "pyracube:cube/jacket"
+				criterion: ""
+				id: "6EC042958030CA5A"
+				type: "advancement"
+			}]
+			x: -2.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["535FFD1AF63D88B7"]
+			icon: {
+				id: "minecraft:iron_pickaxe"
+			}
+			id: "2F9EE37C20441FF2"
+			rewards: [
+				{
+					id: "79E614AE4EEAAC72"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:controller"
+					}
+					type: "item"
+				}
+				{
+					id: "39C79D16B4A1DD97"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			size: 1.3d
+			tasks: [{
+				advancement: "pyracube:cube/absorb_1000"
+				criterion: ""
+				id: "7DDE0D11598DEFA0"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 5.4d
+		}
+		{
+			dependencies: ["2F9EE37C20441FF2"]
+			icon: {
+				id: "minecraft:netherite_pickaxe"
+			}
+			id: "2B172CB5225DFA48"
+			rewards: [
+				{
+					count: 16
+					id: "73B1875C2707C3C3"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "5AD40430F05A908B"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "diamond"
+			size: 1.6d
+			tasks: [{
+				advancement: "pyracube:cube/absorb_10000"
+				criterion: ""
+				id: "083153AA107617F6"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 7.4d
+		}
+	]
+}

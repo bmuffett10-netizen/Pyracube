@@ -1,0 +1,54 @@
+{
+	default_hide_dependency_lines: false
+	default_min_width: 230
+	default_quest_shape: ""
+	filename: "finds"
+	group: "3DDD9833DB9A25E8"
+	icon: {
+		id: "minecraft:gold_ingot"
+	}
+	id: "04866A7A675A483C"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:chest"
+			}
+			id: "587F662BCD1827BA"
+			tasks: [{
+				id: "3FF1C5A4B76B8090"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["587F662BCD1827BA"]
+			icon: {
+				id: "minecraft:gold_ingot"
+			}
+			id: "535DF6CDBAE51B8A"
+			tasks: [{
+				id: "70C9A2B0D3E1AC00"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["535DF6CDBAE51B8A"]
+			icon: {
+				id: "minecraft:diamond"
+			}
+			id: "30098298717DF3D3"
+			tasks: [{
+				id: "11C01B40DC65329F"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+	]
+}

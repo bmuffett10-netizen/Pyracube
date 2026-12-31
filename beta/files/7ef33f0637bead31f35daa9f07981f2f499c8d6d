@@ -1,0 +1,138 @@
+{
+	default_hide_dependency_lines: false
+	default_min_width: 230
+	default_quest_shape: ""
+	filename: "store"
+	group: "055C0024AAACADE6"
+	icon: {
+		id: "sophisticatedstorage:controller"
+	}
+	id: "070AD8FF25F43FFE"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "4AC7549BCB26FF54"
+			rewards: [{
+				id: "2DF60A1CC9803817"
+				item: {
+					count: 1
+					id: "sophisticatedstorage:iron_chest"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [{
+				id: "4FD7BFBB8D7F6AE3"
+				item: { count: 1, id: "sophisticatedstorage:barrel" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4AC7549BCB26FF54"]
+			id: "7CE675313BE0F2AC"
+			rewards: [{
+				count: 2
+				id: "30EF9F55FC479B45"
+				item: {
+					count: 1
+					id: "functionalstorage:oak_1"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "2F62FE482A8A4265"
+				item: { count: 1, id: "functionalstorage:oak_4" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7CE675313BE0F2AC"]
+			id: "132E04742A4A5B68"
+			tasks: [
+				{
+					id: "2CCA840D08903F2D"
+					item: { count: 1, id: "functionalstorage:storage_controller" }
+					type: "item"
+				}
+				{
+					id: "4E40CB890B2386CC"
+					item: { count: 1, id: "functionalstorage:linking_tool" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7CE675313BE0F2AC"]
+			id: "1D9C862B67311016"
+			tasks: [{
+				id: "04F38EDF42902F4A"
+				item: { count: 1, id: "functionalstorage:compacting_drawer" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 1.6d
+		}
+		{
+			dependencies: ["4AC7549BCB26FF54"]
+			id: "64AAF2CBCB826FF5"
+			tasks: [{
+				id: "5DD6F030C3BDD8A4"
+				item: { count: 1, id: "sophisticatedstorage:controller" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -1.6d
+		}
+		{
+			dependencies: ["4AC7549BCB26FF54"]
+			id: "63D9816F4FD863BE"
+			tasks: [{
+				id: "1C06F6FAAC1314A7"
+				item: { count: 1, id: "sophisticatedbackpacks:magnet_upgrade" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.8d
+		}
+		{
+			dependencies: ["132E04742A4A5B68"]
+			id: "67BCAD4DB287CD07"
+			rewards: [{
+				count: 4
+				id: "03CA4D70D6DCCB49"
+				item: {
+					count: 1
+					id: "minecraft:ender_pearl"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "3AB5D89D3C069BC7"
+				item: { count: 1, id: "functionalstorage:ender_drawer" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -1.6d
+		}
+		{
+			dependencies: ["132E04742A4A5B68"]
+			id: "6918B1946AD65BC5"
+			tasks: [{
+				id: "142CB664E3314A1D"
+				item: { count: 1, id: "computercraft:computer_normal" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+	]
+}

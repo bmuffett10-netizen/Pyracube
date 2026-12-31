@@ -1,0 +1,242 @@
+{
+	default_hide_dependency_lines: false
+	default_min_width: 230
+	default_quest_shape: ""
+	filename: "kitchen"
+	group: "3DDD9833DB9A25E8"
+	icon: {
+		id: "farmersdelight:cooking_pot"
+	}
+	id: "44DF3BCA09CB8247"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "3336E15B54F04B8E"
+			rewards: [{
+				count: 4
+				id: "1ED5B4616A7E6A62"
+				item: {
+					count: 1
+					id: "farmersdelight:rice"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [{
+				id: "0F7CA1A5AA0381C6"
+				item: { count: 1, id: "farmersdelight:flint_knife" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3336E15B54F04B8E"]
+			id: "48295AE47850146B"
+			tasks: [{
+				id: "4D100BEAE28B944F"
+				item: { count: 1, id: "farmersdelight:cutting_board" }
+				type: "item"
+			}]
+			x: 1.8d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3336E15B54F04B8E"]
+			id: "285B1DBDAFA0DB5E"
+			tasks: [{
+				id: "244EE521C928A98B"
+				item: { count: 1, id: "farmersdelight:stove" }
+				type: "item"
+			}]
+			x: 1.8d
+			y: 1.8d
+		}
+		{
+			dependencies: [
+				"48295AE47850146B"
+				"285B1DBDAFA0DB5E"
+			]
+			id: "1649EF1019B691F9"
+			rewards: [{
+				count: 8
+				id: "174A8199C5C730E2"
+				item: {
+					count: 1
+					id: "minecraft:bowl"
+				}
+				type: "item"
+			}]
+			size: 1.3d
+			tasks: [{
+				id: "3482A2B3E120AED1"
+				item: { count: 1, id: "farmersdelight:cooking_pot" }
+				type: "item"
+			}]
+			x: 3.6d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1649EF1019B691F9"]
+			id: "3BD329096F414BF0"
+			rewards: [
+				{
+					count: 8
+					id: "621D0598666AF335"
+					item: {
+						count: 1
+						id: "minecraft:carrot"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "21C6E2C13F89EFFB"
+					item: {
+						count: 1
+						id: "minecraft:potato"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "098565FDA9F42086"
+				item: { count: 1, id: "farmersdelight:beef_stew" }
+				type: "item"
+			}]
+			x: 5.4d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3BD329096F414BF0"]
+			id: "20BE025BC7C2464D"
+			rewards: [{
+				id: "124ACF359EC869DA"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "57CF4A84E1AA95F3"
+				item: { count: 1, id: "farmersdelight:roast_chicken_block" }
+				type: "item"
+			}]
+			x: 7.2d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3336E15B54F04B8E"]
+			id: "5162F74157ABD966"
+			tasks: [{
+				count: 4L
+				id: "140169E22F6FE157"
+				item: { count: 1, id: "farmersdelight:rich_soil" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.8d
+		}
+		{
+			dependencies: ["1649EF1019B691F9"]
+			id: "3BC1A3C17033AF94"
+			rewards: [{
+				id: "6D4EBA2D6FFC343E"
+				item: {
+					count: 1
+					id: "cookingforblockheads:sink"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "5887E3776AF5BF51"
+					item: { count: 1, id: "cookingforblockheads:cooking_table" }
+					type: "item"
+				}
+				{
+					id: "0B34E783CD478049"
+					item: { count: 1, id: "cookingforblockheads:white_oven" }
+					type: "item"
+				}
+				{
+					id: "3A90EC785F853AA2"
+					item: { count: 1, id: "cookingforblockheads:white_fridge" }
+					type: "item"
+				}
+			]
+			x: 5.4d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5162F74157ABD966"]
+			id: "34099E30463FDE70"
+			rewards: [{
+				count: 16
+				id: "35E0D759DB9434DD"
+				item: {
+					count: 1
+					id: "minecraft:bone_meal"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "69FEAAFEDF52C629"
+				item: { count: 1, id: "bonsaitrees4:bonsaipot" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.6d
+		}
+		{
+			dependencies: ["34099E30463FDE70"]
+			id: "73A13989EDF09A8D"
+			rewards: [{
+				count: 4
+				id: "420F417FC731D0FD"
+				item: {
+					count: 1
+					id: "minecraft:honeycomb"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "06BF5A64AAF7B1EB"
+				item: { count: 1, id: "productivebees:advanced_oak_beehive" }
+				type: "item"
+			}]
+			x: 1.8d
+			y: 3.6d
+		}
+		{
+			dependencies: ["73A13989EDF09A8D"]
+			id: "33F5CE8C093F2CFC"
+			rewards: [{
+				id: "6BE1662A988AC9DE"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "5C29253D506EF3D8"
+				item: { count: 1, id: "productivebees:centrifuge" }
+				type: "item"
+			}]
+			x: 3.6d
+			y: 3.6d
+		}
+		{
+			dependencies: ["3BC1A3C17033AF94"]
+			icon: {
+				id: "ars_nouveau:source_berry_pie"
+			}
+			id: "7F09C812F6185465"
+			tasks: [{
+				id: "1B1A0AAB77A01A62"
+				type: "checkmark"
+			}]
+			x: 7.2d
+			y: 2.0d
+		}
+	]
+}
